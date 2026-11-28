@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "pinterest-pro",
+   "name": "Pinterest Pro",
+   "version": "14.45.0",
+   "type": "app",
+   "cat": "Fotografía y video",
+   "icon": "https://cdn-icons-png.flaticon.com/512/3536/3536559.png",
+   "size": "136.16 MB",
+   "rating": 4.5,
+   "desc": "Un mundo de inspiración en un solo lugar.\n\nPinterest es un sitio de infinitas posibilidades. Te permite:\n- Explorar nuevas ideas\n- Comprar nuevas tendencias\n- Probar algo nuevo\n\nExplora un sinfín de ideas y haz tus sueños realidad. En Pinterest, nada es imposible: \n¿Tener el guardarropa de tus sueños? ¿Encontrar nuevas recetas para la semana? ¿Comprar elementos de decoración que combinen con tu hogar? ¿Crear la vida que deseas? \n\nEs posible.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/tk2k7re3upz1"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.pinterest",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.pinterest",
+   "vc": 14458020,
+   "updated": "2026-11-28",
+   "ts": 1795905211656,
+   "badge": "Nuevo"
+  },
+  {
    "id": "photo-lab",
    "name": "Photo Lab",
    "version": "3.13.130",
