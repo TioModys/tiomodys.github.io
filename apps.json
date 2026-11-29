@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "backdrops-pro",
+   "name": "Backdrops Pro",
+   "version": "6.6.1",
+   "type": "app",
+   "cat": "Personalización",
+   "icon": "https://play-lh.googleusercontent.com/nJ-352BP-U_6SqWbx2VDt-MJ6wvc8FB4g7xKdi1oFc-_r-yV8_ehZ7NL1Mc2e9vOfd5eq6oCipq5E59QD9EeaDE",
+   "size": "26.32 MB",
+   "rating": 4.5,
+   "desc": "Bienvenido a tu nueva aplicación de fondos de pantalla favorita.\n\nLos únicos fondos de pantalla que necesitarás siempre. Dale la bienvenida a Backdrops.\n\nExplora\nFiltra cientos de fondos de pantalla originales hechos a mano por el equipo de Backdrops. Disfruta fondos de pantalla exclusivos diseñados específicamente para tus dispositivos. No encontrarás estos fondos en ninguna otra aplicación.\n\nSocialicemos\nÚnete a la acción y sube tus propios fondos de pantalla. Comparte tus propias obras o fotografías. Sólo el material original de alta calidad será aprobado para la pestaña Comunidad. Esto asegura una colección completa de fotos dignas de convertirse en tu fondo de pantalla. El equipo de Backdrops compartirá también fotos de alta calidad de dominio público.\n\nFondo de pantalla del día\nVuelve todos los días para descubrir un nuevo fondo. Aquí es donde mostramos los fondos de pantalla más recientes, o sólo algunos de nuestros favoritos. Ponte en contacto con nosotros si deseas que tus obras originales estén en el centro de atención.\n\nLa variedad le da sabor a la vida\nDisfruta de una amplia variedad de fondos de pantalla con diferentes estilos y sabores, como diseño material, minimalista, patrones, paisajes, espacio exterior, vistas de la Tierra, estilo abstracto, fotografía, temas amistosos, geométricos, fondos de pantalla oscuros AMOLED y mucho más.\n\nColecciones Premium\nDesbloquea colecciones de bonificación para ganar acceso a incluso más diseños originales. Estas colecciones se actualizarán junto con la sección Explorar. Más fondos de pantalla significan más felicidad.\n\nFavoritos\nHaz clic en algunos corazones y crea tu propia colección. Ten todos tus favoritos a la mano para acceder rápidamente a ellos. Combina con Muzei para que tus favoritos roten como fondo de pantalla en base al tiempo de tu preferencia.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/e7eh4pfwz6fo"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.backdrops.wallpapers",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.backdrops.wallpapers",
+   "vc": 318,
+   "updated": "2026-11-29",
+   "ts": 1795938727966,
+   "badge": "Nuevo"
+  },
+  {
    "id": "mimo-pro",
    "name": "Mimo Pro",
    "version": "9.39",
