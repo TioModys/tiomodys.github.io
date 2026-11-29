@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "365scores-pro",
+   "name": "365Scores Pro",
+   "version": "15.0.3",
+   "type": "app",
+   "cat": "Entretenimiento",
+   "icon": "📱",
+   "size": "51.41 MB",
+   "rating": 4.8,
+   "desc": "Resultados, noticias, partidos, estadísticas, tablas, perfiles de jugador, etc.\n\nLa app de resultados en vivo más completa del mercado ya está en tu bolsa.\n\nEn 365Scores encontrarás todo lo que necesites para seguir de cerca tus deportes favoritos: resultados en vivo, noticias, estadísticas, videos, análisis y mucho más. Cubrimos 10 deportes y más de 2000 competiciones de todo el mundo.\n\nPersonaliza tu experiencia como nunca antes.\nSigue a tus equipos y ligas favoritas, y ahora también gestiona tu experiencia con el nuevo calendario deportivo. Organiza tu agenda, recibe recordatorios y no te pierdas ningún partido.\n\nAdemás, puedes seguir a tus jugadores preferidos, tanto del fútbol como del básquet. Conoce todos sus datos, partidos, estadísticas, y marca como favoritos a tus ídolos para recibir alertas personalizadas. ¿Una promesa en el exterior? También la puedes seguir.\n\nCobertura total del fútbol latinoamericano y global:\nSeguimos de cerca torneos como la Liga MX, Liga Profesional Argentina, LigaPro Ecuador, Liga 1 Perú, Copa de Primera Paraguay, Campeonato Nacional Chile, y también las ligas más importantes del mundo:\nLa Liga, Premier League, Bundesliga, Serie A, Ligue 1, Champions League, Libertadores, Sudamericana, Europa League y muchas más.\n\n¿Qué hace única a 365Scores?\nNotificaciones en tiempo real:\nRecibe al instante los goles, tarjetas, noticias clave y cualquier evento relevante de tus equipos y ligas favoritas.\n\nNotificaciones personalizadas:\nDecide qué quieres recibir y cuándo. Tu controlas tu experiencia.\n\nGuía de TV:\nTe decimos en qué canal o plataforma ver cada partido, país por país.\n\nCalendario deportivo\nCon nuestro nuevo calendario deportivo podrás estar pendiente siempre de tus ligas y equipos favoritos\n\nMercado de pases:\nSigue todas las transferencias y rumores. No te pierdas ningún movimiento.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/h9bngmgop62g"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.scores365",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.scores365",
+   "vc": 1502,
+   "updated": "2026-11-29",
+   "ts": 1795977390792,
+   "badge": "Nuevo"
+  },
+  {
    "id": "findmykids",
    "name": "Findmykids",
    "version": "2.12.6",
