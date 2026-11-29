@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "mimo-pro",
+   "name": "Mimo Pro",
+   "version": "9.39",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://cdn.aptoide.com/imgs/6/6/1/661a86ee55d4eacae849b574c4e95988_icon.png",
+   "size": "163.28 MB",
+   "rating": 4.9,
+   "desc": "Aprende a programar en Español. Programación y código - Python, JavaScript, HTML\n\nAprende Python, JavaScript, HTML, CSS o SQL y domina el desarrollo moderno asistido por IA para convertirte en un desarrollador preparado para la era de la inteligencia artificial. Mimo es una app que te lleva desde cero hasta crear proyectos reales con IA. Obtén los conocimientos y herramientas necesarios para crear software listo para producción y dar tus primeros pasos hacia una carrera en programación. Empieza a crear proyectos sólidos para tu portfolio, desarrolla habilidades de futuro y da el siguiente paso más allá de la sintaxis — ¡descarga Mimo y empieza tu camino ahora!\n\nPara quién es Mimo\n\nMimo está pensado para cualquiera que quiera convertirse en desarrollador y busque un proceso claro, estructurado y efectivo. A diferencia de las apps basadas en tutoriales pasivos o trucos rápidos de IA, Mimo te enseña habilidades prácticas y relevantes. Pasas de tu primera línea de código a dominar el desarrollo asistido por IA mientras construyes un portfolio con proyectos reales.\n\nQué te ofrece Mimo\n\n- Mimo es una app completa de programación con rutas guiadas y un entorno impulsado por IA que te ayuda a crear apps, juegos y sitios web funcionales.\n- Aprende los fundamentos de Python, JavaScript, HTML, CSS, SQL y más.\nAvanza de principiante a desarrollador con rutas estructuradas en Front-End, Full-Stack, Python y Backend impulsadas por IA.\n- Crea apps, webs y herramientas que destaquen en tu portfolio profesional.\n- Practica desarrollo moderno con IA: entiende, edita y mejora tu código como un desarrollador actual.\n- Programa donde quieras con nuestro IDE móvil — escribe y ejecuta Python, JavaScript y HTML directamente en la app.\n- Aprende herramientas, colaboración y flujos usados por desarrolladores modernos.\n- Sigue tu progreso, consigue certificados y mantén tu motivación con rachas y rankings.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/tlbzhr9zvfyp"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.getmimo",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.getmimo",
+   "vc": 1795186946,
+   "updated": "2026-11-29",
+   "ts": 1795938045527,
+   "badge": "Nuevo"
+  },
+  {
    "id": "pinterest-pro",
    "name": "Pinterest Pro",
    "version": "14.45.0",
