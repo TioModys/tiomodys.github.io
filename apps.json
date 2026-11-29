@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "clone-app",
+   "name": "Clone App",
+   "version": "4.2.5",
+   "type": "app",
+   "cat": "Personalización",
+   "icon": "https://play-lh.googleusercontent.com/DZCEc2OL0xbAeQs1FPzhpwVon-XVjWsWtXLN1oEtgOSDWY8q8nLFGnCYkLkttEwb2Va-SXWIsp8FoSLg7b8N",
+   "size": "59.39 MB",
+   "rating": 3.8,
+   "desc": "Clona tus apps y juegos favoritos para usar varias cuentas.\n\nClone App (también conocida como XClone App) es un clonador de aplicaciones / bóveda privada para ocultar aplicaciones. Utilizando tecnología de virtualización de Android, crea un espacio paralelo/dual para clonar aplicaciones sociales y de juegos – como WhatsApp Clone, Facebook Clone, Instagram Clone, Messenger Clone, WhatsApp dual, doble aplicación, segundo WhatsApp – permitiendo la gestión de múltiples cuentas en un solo dispositivo mientras mantiene las aplicaciones/juegos ocultos para proteger la privacidad.\n\nCaracterísticas Clave\n\n★ Clonación de Apps en Espacio Paralelo/Dual & Gestión de Múltiples Cuentas\n✓ Gratis para usar: Admite dos cuentas por aplicación. Desbloquea clonación ilimitada con actualización VIP.\n✓ Compatibilidad total con las principales apps sociales: WhatsApp, Facebook, Instagram, LINE, Messenger, Snapchat, Telegram, etc.\n✓ Compatibilidad total con juegos populares: Free Fire (FF), Mobile Legends: Bang Bang (MLBB), Clash of Clans (COC), eFootball, etc.\n✓ Separación completa entre cuentas personales y de trabajo – cero cruce de datos.\n\n★ Bloqueo de Apps\n✓ Evita el acceso no autorizado a aplicaciones con protección por contraseña.\n\n★ Álbum Privado\n✓ Oculta Fotos y Videos\nLos medios almacenados en la bóveda desaparecen de tu galería principal. Accesibles solo dentro del espacio seguro.\n\n★ Descargador de Videos\n✓ Descarga Videos y Música\nDetecta automáticamente recursos multimedia mientras navegas. Descargas de alta velocidad con un toque a la bóveda (nunca se guardan en la galería local).\n\n★ Ocultador de Apps\n✓ Oculta juegos privados o aplicaciones sociales en la bóveda para evitar su detección.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/5hw2vv8gua0f"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.pengyou.cloneapp",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.pengyou.cloneapp",
+   "vc": 843,
+   "updated": "2026-11-29",
+   "ts": 1795940150602,
+   "badge": "Nuevo"
+  },
+  {
    "id": "tuktuki",
    "name": "TukTuki",
    "version": "1.4.3",
