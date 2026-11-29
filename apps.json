@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "tuktuki",
+   "name": "TukTuki",
+   "version": "1.4.3",
+   "type": "app",
+   "cat": "Entretenimiento",
+   "icon": "https://play-lh.googleusercontent.com/UmqofFb6IueBTGA-jpYhkMbpEVbGqg6MJJCjuOIBnVf8JGo_jN2zZ1fqPeg6szOGVegIBswoLhjof2Xq8xTkIY4=w240-h480-rw",
+   "size": "37.13 MB",
+   "rating": 4.5,
+   "desc": "Disfrute de dramas cortos indios con comedia, suspenso, romance e historias de acción.\n\nTuktuki es tu destino ideal para encontrar dramas cortos y series web indias, perfectos para tu ritmo de vida acelerado. Con episodios breves e impactantes, Tuktuki te trae lo mejor en comedia, thrillers, acción y romance, todo diseñado para adaptarse a tu rutina. Ya sea que estés tomando un café, atascado en el tráfico o simplemente necesites una escapada rápida, Tuktuki está diseñado para el espectador moderno y en movimiento. ⏱️🎬\n\nRepleto de contenido indio, Tuktuki ofrece microdramas fáciles de ver y perfectamente adaptados a quienes disfrutan del entretenimiento rápido. Cortos, conmovedores e impactantes, cada episodio está diseñado para mantenerte entretenido en tan solo unos minutos. 💥🔥\n\nPor qué te encantará Tuktuki:\n- Episodios de 2 minutos para engancharte 🍿: Dramas de ritmo rápido e impactantes, perfectos para tus descansos diarios.\n\n- Todos los géneros, una sola plataforma 🎬: Desde comedia y romance hasta thrillers y acción, hay algo para todos los gustos.\n- Diseñado para ver en dispositivos móviles 📱: Optimizado para pantallas pequeñas, para que puedas verlo donde y cuando quieras.\n- Nuevos episodios cada semana 📅: Contenido fresco añadido regularmente para mantenerte enganchado.\n- Bajo consumo de datos 📶: Disfruta de entretenimiento sin interrupciones, incluso con baja velocidad de conexión.\n\nPor qué Tuktuki es perfecto para ti:\n- Dramas trepidantes ⏳: Engánchate con historias vibrantes que solo te llevarán 2 minutos.\n- Contenido exclusivo de la India 🇮🇳: Accede a series web y minidramas diseñados para el público indio.\n- Entretenimiento rápido ⚡: Ideal para escapadas, tiempos de espera o una escapada rápida de la rutina. - Transmisión fluida 🖥️: Transmisión HD fluida incluso con internet lento, optimizada para móviles y bajo consumo de datos.\n- Siempre fresco 🌱: Vuelve para ver nuevos episodios y contenido nuevo cada semana.\n\nGéneros que te encantarán en Tuktuki:\n- Series de comedia 😂: Ríete a carcajadas con una enorme colección de dramas de comedia indios.\n- Thrillers y misterio 🎥: Sumérgete en thrillers dramáticos y series de misterio que te mantendrán en vilo.\n- Acción y aventura 💥: Secuencias de acción trepidantes con una descarga de adrenalina.\n- Series románticas web 💘: Disfruta de historias de amor conmovedoras con giros inesperados.\n\nInformación de suscripción:\n- ¡Descarga y disfruta de Tuktuki gratis!\n\n¿Quieres una experiencia aún más fluida y casi sin anuncios?\n\nPásate a Tuktuki Premium y disfruta de:\n- Anuncios mínimos 🚫: Una experiencia de visualización prácticamente sin anuncios.\n\nTuktuki: dramas cortos y series web indias diseñadas para tu ritmo de vida acelerado. ¡Descárgalo ahora y disfruta de historias cortas con un gran impacto! 🖤🎬",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/ebankfyqgiby"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.tuktuki.app",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.tuktuki.app",
+   "vc": 89,
+   "updated": "2026-11-29",
+   "ts": 1795939504294,
+   "badge": "Nuevo"
+  },
+  {
    "id": "backdrops-pro",
    "name": "Backdrops Pro",
    "version": "6.6.1",
