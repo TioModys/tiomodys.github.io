@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "findmykids",
+   "name": "Findmykids",
+   "version": "2.12.6",
+   "type": "app",
+   "cat": "Estilo de vida",
+   "icon": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Findmykids.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+   "size": "172.72M",
+   "rating": 4.8,
+   "desc": "GPS localizador familiar y rastreo app. Control parental y app lock\n\nFind my kids es una aplicaciones que permite a los padres no tener que preocuparse cuando sus hijos no aparecen o no atienden sus llamadas:\n\nUsa el GPS localizador - mira la ubicación de tu hijo en el mapa y ve su historial de movimientos a lo largo del día, asegúrate de que no visita sitios peligroso.\n\nEscucha los sonidos alrededor - escucha lo que pasa cerca de tu hijo y asegurate de que están bien y en buena compañía.\n\nEnvía un tono de llamada - Envía un tono de llamada al teléfono de tu hijo en caso de que haya olvidado el teléfono en su mochila o tenga el modo silencioso activado, igual escuchara la llamada.\n\nControla sus aplicaciones - encontrar qué aplicaciones usa durante el tiempo en el colegio y descubre si ha estado jugando en clases en vez de prestar atención. \n\nControla su seguridad - recibe una notificación cuando tu hijo llegue al colegio, vuelva a casa o se llegue a un lugar inesperado. (Esta función debe ser activada manualmente) \n\nControla su nivel de batería - seguimiento tu hijo recibirá una notificación cuando su nivel de batería sea bajo, recordandole que debe cargarlo. \n\nChat de la familia - Comunicate con tu hijo a través de un chat privado en la app y enviale divertidos Stickers.\n\nFelicita a tu hijo - ¡Hazle saber a tu hijo que estar orgulloso de sus logros enviándole corazones!\n\nAplicaciones de control parental\n\nLa app Find my kids tiene como unico objetivo la seguridad de tu hijo y su control parental. La app no puede instalarse en el móvil si el consentimiento de tu hijo, sino sólo y únicamente bajo su consentimiento. Los datos personales se almacenan estrictamente de acuerdo con la legislaciones y políticas del RGPD.",
+   "modinfo": "✅ Premiun\n\n⚠️ Importante: Crear una cuenta nueva",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/ccphfiabzwq7"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=org.findmykids.app",
+   "mod": true,
+   "shots": [],
+   "cover": "https://cdn-frontend.findmykids.org/img/fmk_new/m_top_mobile_bg.jpg",
+   "pkg": "org.findmykids.app",
+   "vc": 2012061,
+   "updated": "2026-11-29",
+   "ts": 1795954143737,
+   "badge": "Nuevo"
+  },
+  {
    "id": "clone-app",
    "name": "Clone App",
    "version": "4.2.5",
