@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "pacer-pro",
+   "name": "Pacer Pro",
+   "version": "13.11.1",
+   "type": "app",
+   "cat": "Salud y fitness",
+   "icon": "https://m.media-amazon.com/images/I/61SawaNYXyL.png",
+   "size": "54.18 MB",
+   "rating": 4.9,
+   "desc": "Contador de pasos y seguimiento de calorías, podómetro para caminar y correr.\n\n\"Podómetro: Contador de Pasos, Calorías y Peso\" sincroniza pasos y calorías con Fitbit & Garmin\n\n\nCómo funciona:\n-Sólo descarga y abre. Nuestra app rastrea tus pasos mientras tengas tu móvil\n-Revise toda la historia desde la ficha “Trends“\n-Apoya y anima amigos desde la ficha “Grupos“\n-Rastrea tu peso desde la ficha “Yo“\n\n\n\nAlgunos tips para asegurar precisión:\n1. Intente usar “Modo Estándar“ para móviles que no contarán pasos cuando la pantalla esté bloqueada. (Esto tal vez ocupe más batería)\n2. Si utiliza herramientas de limpiar, agregue nuestra app a la lista “ignorar“ para que el contador de pasos no se apague\n3. Todos son diferentes, asegúrese de ajustar la sensibilidad del contador de pasos si es necesario\n\n\n\nNota Importante:\nAlgunos móviles no pueden contar pasos si la pantalla está apagada o bloqueada. Hacemos lo posible para asegurar que apoyamos los móviles posibles, pero si se encuentra con este problema y los pasos de arriba no funcionan, tal vez sea limitación del dispositivo. Envíe un mensaje a nuestro e-mail de apoyo, haremos lo posible por ayudar.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/pt1zr69g8dtb"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=cc.pacer.androidapp",
+   "mod": true,
+   "shots": [],
+   "pkg": "cc.pacer.androidapp",
+   "vc": 2026102600,
+   "updated": "2026-11-30",
+   "ts": 1796104340388,
+   "badge": "Nuevo"
+  },
+  {
    "id": "sygic-pro",
    "name": "Sygic Pro",
    "version": "26.7.1",
