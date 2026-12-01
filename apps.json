@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "prequel",
+   "name": "PREQUEL",
+   "version": "2.2.2",
+   "type": "app",
+   "cat": "Fotografía y video",
+   "icon": "https://play-lh.googleusercontent.com/pPJGzGVWC3_1f2xhjxoRjsj7H1V6q6HGKezQ6V-4UME70fkWuTRukzL_9u8svuY4nnYkg3FPteIt7K-1QW2I=s0-br30",
+   "size": "143.56 MB",
+   "rating": 4.5,
+   "desc": "Filtros para fotos, collage de fotos, retoque de fotos, VHS y editor de video\n\nPrequel es un editor de fotos y video para crear contenido con filtros, efectos, collage, retoque, texto y estilos vintage. Edita fotos, mejora retratos, crea collages y aplica filtros para fotos o videos desde una sola app.\n\nEDITOR DE FOTOS Y FILTROS\n\nUsa más de 200 filtros para fotos y videos: Film, Grain, Retro, VHS, blanco y negro, Y2K, Anime, Sepia, Teal y muchos más. Combina cada filtro para fotos con ajustes de color, luz, desenfoque y efectos para crear tu propio estilo.\n\nPrequel funciona como una aplicación para editar fotos tanto con cambios rápidos como con herramientas más detalladas. Puedes editar imágenes, mejorar fotos y guardar tus combinaciones favoritas como plantillas para fotos y presets personalizados.\n\nCOLLAGE DE FOTOS\n\nCrea un collage de fotos con varias imágenes, bordes y espacios ajustables. Usa el collage para fotos con filtros, fondos, stickers, texturas y texto. También puedes combinar fotos y videos para crear composiciones con un mismo estilo visual.\n\nRETOQUE Y EDITOR DE ROSTROS\n\nUsa herramientas de photo retouch para suavizar la piel, mejorar retratos y ajustar detalles del rostro. El editor de rostros en fotos permite trabajar ojos, nariz, labios y otras zonas, mientras que el editor corporal ayuda a ajustar proporciones.\n\nCombina retoque de fotos con filtros de belleza, efectos y ajustes de color. Todas las ediciones se pueden cambiar o deshacer mientras trabajas.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/fukxp3xk4iw8"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.prequel.app",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.prequel.app",
+   "vc": 10500625,
+   "updated": "2026-12-01",
+   "ts": 1796157402977,
+   "badge": "Nuevo"
+  },
+  {
    "id": "pacer-pro",
    "name": "Pacer Pro",
    "version": "13.11.1",
