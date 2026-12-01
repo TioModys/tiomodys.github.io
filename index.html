@@ -1105,12 +1105,42 @@ function adForm(i){
   const snAdd=(label,link)=>{const ls=snT.value.split('\n').map(x=>x.trim()).filter(Boolean).filter(x=>x.split('|').pop().trim());ls.push(label+' | '+link);snT.value=ls.join('\n')};
   const snSubir=(url,fd,onp)=>new Promise((res,rej)=>{
     const x=new XMLHttpRequest();snX=x;x.open('POST',url);
-    x.upload.onprogress=e=>{if(e.lengthComputable)onp(e.loaded,e.total)};
+    let ult=0,tot=0;const t0=Date.now();
+    x.upload.onprogress=e=>{if(e.lengthComputable){ult=e.loaded;tot=e.total;onp(e.loaded,e.total)}};
     x.onload=()=>res(x.responseText);
-    x.onerror=()=>rej(new Error('falló la conexión (o el navegador bloqueó la subida)'));
-    x.onabort=()=>rej(new Error('subida cancelada'));
+    x.onerror=()=>rej(Object.assign(new Error('se cortó la conexión '+(tot?`a los ${fmtB(ult)} de ${fmtB(tot)} (${Math.round(ult/tot*100)}%)`:'antes de empezar')+` tras ${mmss((Date.now()-t0)/1000)}`),{ult,tot}));
+    x.onabort=()=>rej(Object.assign(new Error('subida cancelada'),{cancel:true}));
     x.send(fd);
   });
+  const snEsp=ms=>new Promise(r=>setTimeout(r,ms));
+  // 3 intentos por archivo; si el primero falla antes de enviar nada, el segundo usa fetch (sin barra) por si el problema es del navegador
+  async function snSubirArchivo(f,key,i,n){
+    let ultimo=null,fetchAntes=false;
+    for(let k=1;k<=3&&!snStop;k++){
+      try{
+        snPF.style.width='0%';snPT.textContent=k>1?`Reintento ${k} de 3…`:'Preparando…';
+        const r=await fetch('https://send.now/api/upload/server?key='+encodeURIComponent(key));
+        const sv=await r.json();
+        if(!sv.result)throw new Error('no me dieron dirección de subida (revisa la clave)');
+        const fd=new FormData();fd.append('sess_id',sv.sess_id);fd.append('file_0',f,f.name);
+        if(fetchAntes){
+          snPT.textContent='Subiendo sin barra de progreso (modo alterno)…';snPF.style.width='100%';
+          const up=await fetch(sv.result,{method:'POST',body:fd});return await up.text();
+        }
+        const t0=Date.now();
+        return await snSubir(sv.result,fd,(l,tot)=>{
+          const p=tot?l/tot*100:0,el=(Date.now()-t0)/1000,sp=el>0?l/el:0,rest=sp>0?(tot-l)/sp:0;
+          snPF.style.width=p+'%';
+          snPT.textContent=`${Math.round(p)}% · ${fmtB(l)} de ${fmtB(tot)} · ${fmtB(sp)}/s · faltan ~${mmss(rest)} · transcurrido ${mmss(el)}`;
+        });
+      }catch(e){
+        ultimo=e;if(e.cancel||snStop)throw e;
+        if(!fetchAntes&&e.ult===0)fetchAntes=true;
+        if(k<3){snMsg(`Falló: ${e.message}. Reintentando (${k+1} de 3)…`,1);await snEsp(1500)}
+      }
+    }
+    throw ultimo||new Error('subida cancelada');
+  }
   snC.onclick=()=>{snStop=true;if(snX)snX.abort()};
   snB.onclick=async()=>{
     const key=snK.value.trim();
@@ -1125,21 +1155,12 @@ function adForm(i){
       snPF.style.width='0%';snPT.textContent='Preparando…';
       snMsg(`Subiendo archivo ${i+1} de ${files.length}: ${f.name}`);
       try{
-        const r=await fetch('https://send.now/api/upload/server?key='+encodeURIComponent(key));
-        const sv=await r.json();
-        if(!sv.result)throw new Error('no me dieron dirección de subida (revisa la clave)');
-        const fd=new FormData();fd.append('sess_id',sv.sess_id);fd.append('file_0',f,f.name);
-        const t0=Date.now();
-        const txt=await snSubir(sv.result,fd,(l,tot)=>{
-          const p=tot?l/tot*100:0,el=(Date.now()-t0)/1000,sp=el>0?l/el:0,rest=sp>0?(tot-l)/sp:0;
-          snPF.style.width=p+'%';
-          snPT.textContent=`${Math.round(p)}% · ${fmtB(l)} de ${fmtB(tot)} · ${fmtB(sp)}/s · faltan ~${mmss(rest)} · transcurrido ${mmss(el)}`;
-        });
+        const txt=await snSubirArchivo(f,key,i,files.length);
         snPF.style.width='100%';
         const link=snLink(txt);
         if(link){snAdd(ok===0?base:base+' '+(ok+1),link);ok++}
         else snMsg('Se subió '+f.name+' pero no encontré el enlace. Respuesta: '+txt.slice(0,160),1);
-      }catch(e){snMsg('Error al subir '+f.name+': '+(e.message||e),1);if(snStop)break}
+      }catch(e){snMsg('Error al subir '+f.name+': '+(e.message||e)+(e.cancel?'':'. Prueba con un archivo pequeño: si ese sí sube, el límite es el tamaño. También mantén la pantalla encendida y no cambies de app mientras sube.'),1);if(snStop)break}
     }
     snB.disabled=false;snF.value='';snX=null;snP.style.display='none';
     if(snStop)snMsg(ok?`Subida cancelada. Se agregaron ${ok} archivo(s).`:'Subida cancelada.',1);
