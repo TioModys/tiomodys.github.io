@@ -1064,6 +1064,10 @@ function adForm(i){
 <button class="btn alt" id="snb" type="button">☁️ Subir y agregar botones</button>
 <div id="snp" style="display:none"><div class="snbar"><i id="snpf"></i></div><div id="snpt" style="font-size:13px;color:var(--muted)"></div><button class="chip" id="snc" type="button">Cancelar subida</button></div>
 <div id="snm" style="font-size:13.5px;color:var(--muted);min-height:20px;margin-top:8px"></div>
+<div class="pill" style="margin-top:10px">¿No sube? Súbelo en Send.now y pega aquí el enlace</div>
+<a class="chip" href="https://send.now/upload" target="_blank" rel="noopener">Abrir send.now/upload</a>
+<input class="in" id="snl2" placeholder="Pega aquí el enlace de Send.now" autocapitalize="none" autocorrect="off" spellcheck="false">
+<button class="btn alt" id="snb2" type="button">Agregar como botón de descarga</button>
   <button class="chip" id="fl" type="button">+ Otro enlace</button>
   <label class="pill">Enlace de Play Store (opcional)</label>
   <input class="in" id="f11" placeholder="https://play.google.com/store/apps/details?id=..." value="${esc(a.play||'')}">
@@ -1103,6 +1107,9 @@ function adForm(i){
   };
   // agrega "texto | enlace" y quita las lineas de ejemplo que no tienen enlace
   const snAdd=(label,link)=>{const ls=snT.value.split('\n').map(x=>x.trim()).filter(Boolean).filter(x=>x.split('|').pop().trim());ls.push(label+' | '+link);snT.value=ls.join('\n')};
+  // siguiente texto de boton: DESCARGA APK, DESCARGA APK 2, ... segun las lineas que ya hay
+  const snNext=()=>{const base=snL.value.trim()||'DESCARGA APK';const n=snT.value.split('\n').filter(x=>x.trim().toLowerCase().startsWith(base.toLowerCase())&&x.split('|').pop().trim()).length;return n?base+' '+(n+1):base};
+  $('#snb2').onclick=()=>{const inp=$('#snl2'),l=inp.value.trim();if(!/^https?:\/\//i.test(l)){snMsg('Pega el enlace completo de Send.now (empieza con https://)',1);return}snAdd(snNext(),l);inp.value='';snMsg('Enlace agregado como botón de descarga. Pulsa Guardar.')};
   const snSubir=(url,fd,onp)=>new Promise((res,rej)=>{
     const x=new XMLHttpRequest();snX=x;x.open('POST',url);
     let ult=0,tot=0;const t0=Date.now();
@@ -1115,7 +1122,7 @@ function adForm(i){
   const snEsp=ms=>new Promise(r=>setTimeout(r,ms));
   // 3 intentos por archivo; si el primero falla antes de enviar nada, el segundo usa fetch (sin barra) por si el problema es del navegador
   async function snSubirArchivo(f,key,i,n){
-    let ultimo=null,fetchAntes=false;
+    let ultimo=null,fetchAntes=false;const reg=[];
     for(let k=1;k<=3&&!snStop;k++){
       try{
         snPF.style.width='0%';snPT.textContent=k>1?`Reintento ${k} de 3…`:'Preparando…';
@@ -1135,10 +1142,13 @@ function adForm(i){
         });
       }catch(e){
         ultimo=e;if(e.cancel||snStop)throw e;
+        const msg=e.message==='Failed to fetch'?'el navegador no pudo enviar el archivo (conexión cortada o rechazada por Send.now)':e.message;
+        reg.push(`intento ${k}${fetchAntes?' (modo alterno)':''}: ${msg}`);
         if(!fetchAntes&&e.ult===0)fetchAntes=true;
         if(k<3){snMsg(`Falló: ${e.message}. Reintentando (${k+1} de 3)…`,1);await snEsp(1500)}
       }
     }
+    if(reg.length)throw new Error(reg.join(' · '));
     throw ultimo||new Error('subida cancelada');
   }
   snC.onclick=()=>{snStop=true;if(snX)snX.abort()};
@@ -1158,9 +1168,9 @@ function adForm(i){
         const txt=await snSubirArchivo(f,key,i,files.length);
         snPF.style.width='100%';
         const link=snLink(txt);
-        if(link){snAdd(ok===0?base:base+' '+(ok+1),link);ok++}
+        if(link){snAdd(snNext(),link);ok++}
         else snMsg('Se subió '+f.name+' pero no encontré el enlace. Respuesta: '+txt.slice(0,160),1);
-      }catch(e){snMsg('Error al subir '+f.name+': '+(e.message||e)+(e.cancel?'':'. Prueba con un archivo pequeño: si ese sí sube, el límite es el tamaño. También mantén la pantalla encendida y no cambies de app mientras sube.'),1);if(snStop)break}
+      }catch(e){snMsg('Error al subir '+f.name+': '+(e.message||e)+(e.cancel?'':'. Alternativa: sube el archivo en send.now/upload y pega el enlace en el cuadro de abajo.'),1);if(snStop)break}
     }
     snB.disabled=false;snF.value='';snX=null;snP.style.display='none';
     if(snStop)snMsg(ok?`Subida cancelada. Se agregaron ${ok} archivo(s).`:'Subida cancelada.',1);
