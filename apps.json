@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "smule-pro",
+   "name": "Smule Pro",
+   "version": "13.2.3",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/Utd6tTtOeFyUgCditoIWQAx05T3V-QmAEit64ksdx0HnQ9SS4MeifkC8SVBRxm4QLjvpscr7zp1t-apYP6S21w",
+   "size": "63.32 MB",
+   "rating": 3.9,
+   "desc": "¡Canta solo o con amigos! Comienza a grabar y a hacer música.\n\n¡Canta karaoke solo, con amigos o artistas! Diviértete al grabar audio y canciones con desplazamiento de letras. También podrás cantar con tu cámara encendida o apagada para crear audio y actuaciones de karaoke en video.  Más de 10 millones de canciones de karaoke de todo género, incluyendo grandes éxitos y clásicos latinos. Con tanta variedad, de seguro encontraras tus canciones favoritas. Canta con audio de calidad profesional y efectos de música que te harán sonar mejor. Únete a dúos ilimitados y Canta en Vivo con karaoke GRATIS. Graba canciones y diviértete cantando música popular de artistas famosos como “Tutu,” “Ginza,” “Levitating,” “Ocean Eyes” ¡y más!\n\n¡Crea música como quieras! Canta canciones solo, haz un dúo con amigos, únete a una actuación grupal o canta junto a otros artistas de música populares y otros cantantes. Aprende a cantar y mejora tu voz con un guía de tono en pantalla. Guarda actuaciones privadas y practica tu canto solo o ¡compártelo! La comunidad de Smule te apoyará y es el lugar perfecto para compartir música y colaborar con otros amantes de la música como tu.\n\nCARACTERÍSTICAS\n\n• ¡Todas las canciones que amas! 10M+ canciones para cantar karaoke gratis con letra de todo género, incluyendo pop, rock, latin y más. ¡Disfruta karaoke para cantantes de todo nivel!\n• Canta solo, en dúo, en un grupo, con celebridades de música, o disfruta de las grabaciones de otros cantantes\n• ¡Agrega audio y efectos de música para sonar genial!\n•  Graba audio y canciones con tu cámara apagada o graba video y se creativo con el audio y efectos de video\n• ¡Canta en Vivo! Interpreta tu música En Vivo con amigos y otros amantes de la música\n•  Mantén todas tus actuaciones de karaoke en un solo lugar en tu perfil de Smule\n• ¡Canta a lado de un dúo grabado con estrellas populares como J Balvin, Dua Lipa, Olivia Rodrigo, Karol G, Ed Sheeran, personajes de Disney y más!\n•  Comparte tu canto en los medios sociales: ¡TikTok, Instagram, Facebook, X, WhatsApp, Snapchat y más!\n•  Crea música y practica tus actuaciones en privado, o comparte música y colabora con otros cantantes\n•  Busca canciones y únete a otros para cantar tus partes favoritas con Momentos\n•  Aprende a cantar y a mejorar tu voz con una guía de tono en pantalla y tutoriales de Smule\n•  Comienza a grabar audio y a crear tu música en estilo libre; invita a otros a que se unan a tu canción original\n• ¡Crea mensajes musicales personalizados para tu familia y amigos!\n•  Únete a los desafíos y concursos de Smule para llamar la atención y ganar premios",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/wseckpnfvezh"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.smule.singandroid",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.smule.singandroid",
+   "vc": 13230,
+   "updated": "2026-12-01",
+   "ts": 1796178299490,
+   "badge": "Nuevo"
+  },
+  {
    "id": "prequel",
    "name": "PREQUEL",
    "version": "2.2.2",
