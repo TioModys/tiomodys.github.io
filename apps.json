@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "vocabulary-pro",
+   "name": "Vocabulary Pro",
+   "version": "5.17.0",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://cdn.aptoide.com/imgs/7/4/4/74455fc04bd07d3f3e5fe6c57e1c6aae_icon.png",
+   "size": "85.25 MB",
+   "rating": 4.8,
+   "desc": "Aprende +10 000 palabras nuevas en solo 1 minuto al día\n\n¿Preparado para incrementar el poder de las palabras que usas? La clave para expandir tu vocabulario es aprender palabras nuevas de forma estimulante y divertida. Los estudios muestran que la manera más efectiva de aprender nuevas palabras es con una app que esté diseñada especialmente para ello.\n\nCon la app de Vocabulary, puedes:\n\n- Aprender palabras nuevas con una inversión mínima de tiempo, simplemente usando tu móvil\n- Elige tu propio nivel de dificultad basado en tu maestría actual del español\n- Selecciona las categorías de vocabulario que más se adapten a tus intereses y necesidades\n- Habla y escribe de forma más concisa y confiada, siempre con la palabra más precisa y adecuada\n- Consigue tus objetivos lingüísticos a tu propio ritmo\n- Personaliza las funcionalidades de la app y haz que funcione para ti\n\nLa app de Vocabulary hará que aprender y retener nuevas palabras se convierta en una actividad divertida que te permitirá impresionar a tus amigos y compañeros de trabajo.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/jzluewipvvuq"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.hrd.vocabulary",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.hrd.vocabulary",
+   "vc": 1000724,
+   "updated": "2026-12-01",
+   "ts": 1796180520578,
+   "badge": "Nuevo"
+  },
+  {
    "id": "smule-pro",
    "name": "Smule Pro",
    "version": "13.2.3",
