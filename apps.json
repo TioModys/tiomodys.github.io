@@ -230,7 +230,7 @@
   {
    "id": "mimo-pro",
    "name": "Mimo Pro",
-   "version": "9.39",
+   "version": "9.40.1",
    "type": "app",
    "cat": "Productividad",
    "icon": "https://cdn.aptoide.com/imgs/6/6/1/661a86ee55d4eacae849b574c4e95988_icon.png",
@@ -240,17 +240,17 @@
    "downloads": [
     {
      "label": "DESCARGA APK",
-     "url": "https://send.now/tlbzhr9zvfyp"
+     "url": "https://send.now/c26uuum41dtk"
     }
    ],
    "play": "https://play.google.com/store/apps/details?id=com.getmimo",
    "mod": true,
    "shots": [],
    "pkg": "com.getmimo",
-   "vc": 1795186946,
-   "updated": "2026-11-29",
-   "ts": 1795938045527,
-   "badge": "Nuevo"
+   "vc": 1789752954,
+   "updated": "2026-12-01",
+   "ts": 1796179501033,
+   "badge": "Actualizado"
   },
   {
    "id": "pinterest-pro",
