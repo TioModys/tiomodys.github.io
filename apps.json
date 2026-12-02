@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "ticktick-pro",
+   "name": "TickTick Pro",
+   "version": "8.3.2.0",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://play-lh.googleusercontent.com/8KPT7nVJ2txdpyrAIyAVEdjH4cQIH43ZdBVyjrz7p8AWpykqeo6JPwhUo8Peg8ADpQ",
+   "size": "33.91 MB",
+   "rating": 4.8,
+   "desc": "Tu socio integral en productividad\n\n🥇Gran aplicación de lista de tareas para su nuevo dispositivo Android - The Verge\n🥇La mejor aplicación de tareas para Android - MakeUseOf\n🥇La mejor aplicación de lista de tareas para 2020 - Wirecutter (Una compañía del New York Times)\n🙌La herramienta de productividad favorita de MKBHD",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/id5dskix0p3m"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.ticktick.task",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.ticktick.task",
+   "vc": 8301,
+   "updated": "2026-12-01",
+   "ts": 1796184212460,
+   "badge": "Nuevo"
+  },
+  {
    "id": "vocabulary-pro",
    "name": "Vocabulary Pro",
    "version": "5.17.0",
