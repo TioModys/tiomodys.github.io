@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "camscanner-pro",
+   "name": "CamScanner Pro",
+   "version": "7.30.5",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://img.utdstc.com/icon/099/134/09913487ceb2914a3d4be4baa89360a44487144df3f4e79efd45ab9dec2e303f:600",
+   "size": "263.46 MB",
+   "rating": 4.8,
+   "desc": "Escáner eficiente de documentos portátiles, PDF, texto, escáner de códigos Qr\n\nAplicaciones de escáner más inteligentes.\nCon la confianza de más de 750 millones de usuarios.\n\nCamScanner convertirá su dispositivo en un potente escáner portátil que reconoce automáticamente el texto (OCR) para ayudarle a ser más productivo en el trabajo y en su vida diaria. Descargue la aplicación del escáner para escanear, guardar y compartir al instante cualquier archivo en formato PDF, JPG, Word o TXT.\n\nEscáner de documentos\nEsta pequeña pero potente aplicación de escáner es una herramienta esencial para los estudiantes y cualquier persona involucrada en una pequeña empresa: contables, agentes inmobiliarios, gestores o abogados. Escanea todo lo que quieras, incluyendo recibos, contratos, notas, documentos de fax, libros y almacena tus escaneos como archivos PDF o JPG de varias páginas.\n\nVarios modos de exploración\n- Tarjetas de identidad y pasaportes: un modo específicamente diseñado para escanear rápida y fácilmente los documentos de identidad.\n- Código QR: lee cualquier código QR con la cámara de tu dispositivo.\n\nConvertidores de PDF\n- Convertidor de PDF: crea PDFs desde sitios web, convierte documentos (doc, docx, ppt, pptx) a PDF.\n- Formatos de archivo compatibles: pdf, jpg, doc, txt, xls, xlsm, xlsx, csv, ppt, pptx\n\nCompartir fácilmente\n- Comparte archivos para comentarlos o verlos en WhatsApp, iMessage, Microsoft Teams.\n- Recoge los comentarios de varias personas en un solo archivo en línea.\n- Acelerar la revisión del expediente respondiendo a los comentarios de los demás\n- Recibe notificaciones de la actividad de los archivos que has compartido.\n- Enviar archivos adjuntos por correo electrónico o enviar enlaces a documentos.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/csx0j72kc13b"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.intsig.camscanner",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.intsig.camscanner",
+   "vc": 73051,
+   "updated": "2026-12-03",
+   "ts": 1796277724959,
+   "badge": "Nuevo"
+  },
+  {
    "id": "at-player-pro",
    "name": "AT Player Pro",
    "version": "20261129",
