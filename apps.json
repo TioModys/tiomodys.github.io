@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "sticker-ly-pro",
+   "name": "Sticker.ly Pro",
+   "version": "3.43.0",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/GDTdv4IhXcgZi5pXufGLXXa-AgXgkQiyv5sPJuChz6MN-ieBCOvY5P-9ChL_RldXL0IkO64gQ2WxoLxL13zZ6g",
+   "size": "96.20 MB",
+   "rating": 4.5,
+   "desc": "WAStickerApps\n\nDescubra millones de stickers animados divertidos de WhatsApp y cree sus propios stickers (WAsticker).\n- Explore millones de stickers animados de memes y úselos en sus chats y su estado\n- Siga a sus creadores favoritos para obtener nuevos stickers (WA stickers) inmediatamente\n- Cree stickers animados de sus videos con la nueva tecnología Auto Cut (Corte automático)\n- Exporte fácilmente sus stickers a WhatsApp y Telegram (WASticker Apps)\n- Comparta sus paquetes de stickers gif con amigos a través de enlaces personalizados\n- Construya su marca y hágala crecer con Sticker.ly\n\n\nCómo crear un paquete de stickers para WhatsApp.\n1. Nombra tu paquete de stickers.\n2. Selecciona fotos y recorta stickers de tus fotos.\n3. Elige títulos para personalizar tus stickers.\n4. Exporta tus stickers a WhatsApp y envíalos a tus amigos.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/gq59xagon51g"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.snowcorp.stickerly.android",
+   "mod": true,
+   "shots": [],
+   "cover": "https://cdn.aptoide.com/imgs/4/8/6/48624accc45f1043089572c2261cc4ae_fgraphic.png",
+   "pkg": "com.snowcorp.stickerly.android",
+   "vc": 1033301,
+   "updated": "2026-12-03",
+   "ts": 1796295308017,
+   "badge": "Nuevo"
+  },
+  {
    "id": "dogo-pro",
    "name": "Dogo Pro",
    "version": "10.49.1",
