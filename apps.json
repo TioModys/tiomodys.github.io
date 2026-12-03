@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "among-us",
+   "name": "Among Us",
+   "version": "2026.12.1",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://img.utdstc.com/icon/015/d1c/015d1cecf14c3ef529e92d788304fe58aa571c4e3ebaf4d78d5eea44f693c844:600",
+   "size": "825.45 MB",
+   "rating": 4,
+   "desc": "¡Únete a tus compañeros de equipo en un juego multijugador de trabajo en equipo y traición!\n\nJuega en línea o por WiFi local con 4-15 jugadores mientras intentas preparar tu nave espacial para la partida, ¡pero ten cuidado porque uno será un impostor empeñado en matar a todos!\n\nLos compañeros de tripulación pueden ganar completando todas las tareas o descubriendo y votando al impostor para que salga del barco.\n\nEl impostor puede utilizar el sabotaje para provocar el caos, facilitando las muertes y mejorando las coartadas.",
+   "modinfo": "✅ Recursos Desbloqueados.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/2p1dv0klo4wc"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia",
+   "mod": true,
+   "shots": [],
+   "cover": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000036098/758ab0b61205081da2466386940752c70e0e5ea43bd39e8b9b13eaa455c69b7e",
+   "pkg": "com.innersloth.spacemafia",
+   "vc": 7794,
+   "updated": "2026-12-03",
+   "ts": 1796304681053,
+   "badge": "Nuevo"
+  },
+  {
    "id": "sticker-ly-pro",
    "name": "Sticker.ly Pro",
    "version": "3.43.0",
