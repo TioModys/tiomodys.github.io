@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "dogo-pro",
+   "name": "Dogo Pro",
+   "version": "10.49.1",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://cdn.aptoide.com/imgs/9/1/2/9125bf41810a3eb945bd0aed41590c0a_icon.png",
+   "size": "62.22 MB",
+   "rating": 4.8,
+   "desc": "Entrena de Manera Comprobada\n\n¡Obtén acceso a más de 100 habilidades, juegos, programas de entrenamiento más largos y comentarios personales de entrenadores de perros de Dogo! \n\n¿Qué hace que Dogo sea único? \n\nClicker incorporado \nClicker es una señal de sonido para marcar un comportamiento y un momento preciso por el cual tu doggo es recompensado. Un clicker reduce el tiempo de entrenamiento en aproximadamente un 40%. Clicker suena como un silbido tiene la ventaja de que el sonido que emite es específico y el silbido probablemente se escuchará solo durante el entrenamiento del cachorro. ¡Utiliza nuestro clicker incorporado con una variedad de opciones de sonido en tu entrenamiento de refuerzo positivo! ¿Tu perro tiene problemas de audición? No te preocupes, usa la opción de linterna en lugar de hacer click mientras entrenas a tu cachorro sordo. \n\nMás de 100 trucos \n¿No estás seguro de qué enseñarle a tu perro? Inspírate con Dogo y consulta nuestra biblioteca de más de 100 trucos y comandos. Desde comandos básicos de obediencia como Nombre, Siéntate, Acuéstate, Recuerda, Entrenamiento para ir al baño hasta más avanzado como Gira, Talón, Siéntate y quédate o Busca la correa. \n\nExámenes de video \nDespués de dominar un truco, envía un examen de video a nuestros entrenadores de perros directamente a través de la aplicación y obtén comentarios sobre el rendimiento de tu cachorro. Los entrenadores de Dogo revisarán tu examen dentro de las 24 horas. \n\nEntrenadores de perros profesionales \n¿Estás luchando con el entrenamiento para ir al baño, el entrenamiento de caja, saltos no deseados, la reactividad a otros perros, los ladridos excesivos, la excavación u otros problemas de comportamiento? No dudes en solicitar el asesoramiento de nuestros entrenadores certificados. ¡Estamos aquí para ayudar! \n\nBuenos ejemplos \n¿Estás enseñando un truco a tu cachorro pero no estás seguro de cómo debería ser? Consulta Buenos ejemplos para ver cómo otros estudiantes de Dogo realizan el truco que está aprendiendo tu perro actualmente.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/yoxvkp3jj1dx"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=app.dogo.com.dogo_android",
+   "mod": true,
+   "shots": [],
+   "pkg": "app.dogo.com.dogo_android",
+   "vc": 100490100,
+   "updated": "2026-12-03",
+   "ts": 1796294487967,
+   "badge": "Nuevo"
+  },
+  {
    "id": "camscanner-pro",
    "name": "CamScanner Pro",
    "version": "7.30.5",
