@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "yowindow",
+   "name": "YoWindow",
+   "version": "2.62.3",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/vnWEW4f1CJiU9o5rE0s3V97z4_7zZISwig_M6FmxdxOxSGVm6k6yVsPNbCxnjUiQsWfSa94hriJVDPmQFsYcETI",
+   "size": "53.78 MB",
+   "rating": 4.5,
+   "desc": "Exacto y bonito con paisajes que muestran el tiempo y la estación del año\n\nYoWindow es una nueva y peculiar aplicación meteorológica. Lo mágico en YoWindow es un paisaje viviente que refleja el tiempo atmosférico reinante en su zona. Por ejemplo, si está lloviendo afuera, llueve dentro de YoWindow.\n\nEn YoWindow el atardecer y el amanecer suceden en el mismo momento exacto en que tienen lugar en la vida real.\n\nPero lo mejor es que puede desplazar el tiempo hacia delante. Con solo deslizar el dedo por la pantalla verá cómo va a cambiar el tiempo atmosférico a lo largo del día.\n\n¡Simple!\nToda la información meteorológica en la punta de sus dedos. Usted ve el tiempo meteorológico actual y el pronóstico a lo largo del día y en los próximos días.\n\n¡Bonito!\nAvanzados paisajes cambian en conformidad con las estaciones del año. El trabajo artístico se ha diseñado cuidando hasta el más mínimo detalle. Elija un paisaje que encaje mejor con las características de su zona de residencia",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/rjknu6no3c3e"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=yo.app",
+   "mod": true,
+   "shots": [],
+   "cover": "https://yowindow.com/img/fb_yowindow_preview.jpg",
+   "pkg": "yo.app",
+   "vc": 2403,
+   "updated": "2026-12-03",
+   "ts": 1796345601267,
+   "badge": "Nuevo"
+  },
+  {
    "id": "among-us",
    "name": "Among Us",
    "version": "2026.12.1",
