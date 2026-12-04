@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "sleep-pro",
+   "name": "Sleep Pro",
+   "version": "20261016",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/8pz5w7LhjTwE_GXeAZCUsUVJ0oFR9uqOIY0ptowlJsmt85nV2gnKv25iD6bjqNKpX6UY3hfIPE7YLleN_3BfKP4",
+   "size": "46.89 MB",
+   "rating": 5,
+   "desc": "Monitorea su sueño y le despierta gentilmente con sonidos naturales\n\nDespertador inteligente con seguimiento del ciclo de sueño. Te despierta suavemente en el momento óptimo para una mañana agradable.\n\nDesbloquea la aplicación Sleep as Android, el despertador con monitor de ciclo de sueño. No es una suscripción, sino una licencia de por vida, válida para añadirla a la biblioteca de Google Family. Instala este Unlock y disfruta de todas las funciones.\n\nCARACTERÍSTICAS:\n\n😴 Sueño\n\n✔️ Basado en 15 años de experiencia\n\n✔️ Algoritmos validados https://bit.ly/2NmJZTZ\n\n✔️ Acuéstate a tiempo con la notificación de Hora de Dormir\n\n✔️ ¡El despertar inteligente se siente natural!\n\n✔️ Seguimiento sin contacto Sonar: ¡No se necesita el teléfono en la cama!\n\n✔️ Reconocimiento de sonido impulsado por IA: Antirronquidos, Hablar Dormido, Detección de enfermedades\n\n✔️ Duerme rápido con nanas de sonidos de la naturaleza\n\n✔️ Análisis de la respiración durante el sueño con alarma de baja frecuencia respiratoria\n\n✔️ Sueño Lúcido, Anti-Jetlag...\n\n⏰ Despertar\n\n✔️ Despertador con todas las funciones\n\n✔️ Tonos de alarma suaves\n\n✔️ Canciones o listas de reproducción de Spotify\n\n✔️ Alarma de Amanecer\n\n✔️ Nunca más te quedes dormido con tareas CAPTCHA y Límite de Posponer \n\n📊 Datos\n\n✔️ La privacidad es lo primero\n\n✔️ El asistente de IA te ayuda a entender tu sueño\n\n✔️ Puntuación del Sueño: déficit, regularidad, eficiencia, fases, ronquidos, frecuencia respiratoria, SPO2, HRV\n\n✔️ Tendencias, Etiquetas, Detección de Cronotipo y Consejos",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/pctom5ps0s6f"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.urbandroid.sleep.full.key",
+   "mod": true,
+   "shots": [],
+   "cover": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2025/11/the-android-mascot-sleeping-in-a-bed-while-a-large-ringing-alarm-clock-beside-it.png",
+   "pkg": "com.urbandroid.sleep",
+   "vc": 2311729,
+   "updated": "2026-12-03",
+   "ts": 1796347719166,
+   "badge": "Nuevo"
+  },
+  {
    "id": "yowindow",
    "name": "YoWindow",
    "version": "2.62.3",
