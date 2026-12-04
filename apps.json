@@ -1,6 +1,36 @@
 {
  "apps": [
   {
+   "id": "movie-plus",
+   "name": "Movie! Plus",
+   "version": "17.5",
+   "type": "app",
+   "cat": "Entretenimiento",
+   "icon": "https://play-lh.googleusercontent.com/ONqqLZechDFO7vYJah3VaiCDhTeFDwmnWkw7DoV4Y8JRDSXHaMWHaHMrAbZytpnITObiG0MkyumMxhxPbi6Wog=w240-h480-rw",
+   "size": "116.09 MB",
+   "rating": 4.8,
+   "desc": "Movie Plus: Movies & TV te permite descubrir las últimas películas y series con tráilers, calificaciones, reseñas, carteles, detalles y mucho más. ¡Califica y comenta tus títulos favoritos en cualquier momento y lugar!\n\nDisfruta de esta aplicación gratuita para encontrar películas y programas de TV de todo el mundo, fácil y sin registro. Experimenta una nueva forma de elegir qué ver, con una interfaz moderna, recomendaciones y personalizadas.\n\nCaracterísticas principales:\n• Sin registro: mira películas gratis online.\n• Calidad de vídeo HD y sonido claro.\n• Listas de películas en cartelera, populares y mejor valoradas.\n• Búsqueda por nombre, género o año.\n• Recomendaciones personalizadas en HD.\n• Información de películas por actor.\n• Lista de favoritos e historial.\n• Interfaz fácil de usar y diseño atractivo.\n• Subtítulos disponibles.\n• Navegación rápida y búsqueda inteligente.\n\nCategorías: Acción, Aventura, Comedia, Drama, Familiar, Fantasía, Misterio, Romance, Terror, Animación, Biografía, Deportes, Música y más.",
+   "modinfo": "- ANUNCIOS REMOVIDOS\n- COMPATIBILIDAD MULTI DISPOSITIVO\n- NO REQUIERE VPN",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/4i49eimpc2f3"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [
+    "img/movie-plus-1796361731460-0.jpg",
+    "img/movie-plus-1796361733544-1.jpg"
+   ],
+   "cover": "https://mundotvbox.com/wp-content/uploads/2026/01/logo-movie-plus-2-1024x572.webp",
+   "pkg": "com.fczx.movp",
+   "vc": 90363,
+   "updated": "2026-12-03",
+   "ts": 1796361735605,
+   "badge": "Nuevo"
+  },
+  {
    "id": "sleep-pro",
    "name": "Sleep Pro",
    "version": "20261016",
