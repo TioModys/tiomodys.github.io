@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "myfitnesspal-pro",
+   "name": "MyFitnessPal Pro",
+   "version": "26.47.0",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://images.squarespace-cdn.com/content/v1/53745f82e4b0297decd4eba8/1411674350155-DM4X5P8ZDO0Z2XB5Y323/image-asset.png",
+   "size": "61.01 MB",
+   "rating": 4.8,
+   "desc": "Macros, Dieta y Recetas\n\nLogra tus objetivos de nutrición, calorías, macronutrientes y preparación física con MyFitnessPal. MyFitnessPal permite un seguimiento integral de nutrición y preparación física con todo lo que necesitas para alcanzar tus objetivos. Macronutrientes, calorías, alimentos y entrenamientos: haz un seguimiento de todo en un solo lugar.\n\nMejora tu preparación física y tus hábitos alimenticios. Con MyFitnessPal, obtienes un seguimiento sencillo de calorías, inspiración de alimentos exclusiva, herramientas de seguimiento de la preparación física, orientación de expertos y mucho más. Pronto descubrirás por qué MyFitnessPal es la aplicación de nutrición y seguimiento de alimentos n.º 1 del mundo y ha aparecido en las principales publicaciones mundiales. Descarga la aplicación de salud y nutrición e inicia hoy mismo una prueba gratuita de MyFitnessPal Premium.\n\nMyFitnessPal es más que un monitor de calorías y un diario de alimentos. Monitorea tu progreso de salud y preparación física dentro de la aplicación y obtén información nutricional personalizada para ayudarte a tomar decisiones..\n\nCARACTERÍSTICAS DE MYFITNESSPAL\n\nMonitor de alimentos: haz un seguimiento de las calorías y macros\n■ Seguimiento de alimentos simplificado. Registra rápidamente tus comidas a lo largo del día entre más de 20.5 millones de alimentos (incluidos platillos de restaurantes) de una de las bases de datos de alimentos más grandes disponibles\n■ El monitor de macros permite ver tus proporciones de carbohidratos, grasas y proteínas, ¡no necesitas una aplicación aparte! Establece objetivos personalizados para macros, proteínas, sodio, fibra y más\n■ Asegúrate de mantenerte hidratado con nuestro monitor de agua",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/nqi950v6wpb6"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.myfitnesspal.android",
+   "vc": 51732,
+   "updated": "2026-12-04",
+   "ts": 1796396647365,
+   "badge": "Nuevo"
+  },
+  {
    "id": "movie-plus",
    "name": "Movie! Plus",
    "version": "17.5",
