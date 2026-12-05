@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "daylio-pro",
+   "name": "Daylio Pro",
+   "version": "1.73.0",
+   "type": "app",
+   "cat": "Salud y fitness",
+   "icon": "https://play-lh.googleusercontent.com/wweiF4j7oCrolJVXpqaBf7egP7ia8j0nt4b97ebS7BcRRQLLIp6fA3HDX0qT1qd4UQ",
+   "size": "43.66 MB",
+   "rating": 4.9,
+   "desc": "Diario de ánimo. Digital Journal. Cuaderno para el estrés y la salud mental.\n\nDaylio te permite tener un diario personal sin tener que escribir una sola línea.\n¡Prueba este diario digital con un diseño hermoso, ideal para registrar tu estado de ánimo, reducir el estrés y cuidar tu salud mental GRATIS!\n\n\n😁 QUÉ ES DAYLIO\n\nDaylio es tu diario personal digital para registrar tu estado de ánimo, tus hábitos, y actividades diarias. Una herramienta poderosa para trabajar en tu salud mental, controlar la ansiedad, y alcanzar tus objetivos personales.\n\nFunciona como un cuaderno de ánimo, un registro emocional, un diario de gratitud y un sistema para monitorear el progreso personal. También es útil para personas con TDAH (ADHD), ansiedad, bipolaridad, o que siguen terapias como TCC (CBT).\n\nHaz ejercicio, medita, come bien y agradece cada día. Daylio te ayuda a entender tu mente, establecer claridad emocional y reducir el estrés acumulado.\n\nUsa Daylio como:\n\n- Cuaderno de ánimo\n- Diario de gratitud\n- Registro de hábitos y metas\n- Apoyo para la ansiedad y el estrés\n- Seguimiento diario de emociones\n- Cuaderno privado para reflexiones personales",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/pegg0t681ibz"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=net.daylio",
+   "mod": true,
+   "shots": [],
+   "cover": "https://www.ahead.ie/userfiles/images/AT%20Hive/AT%20Hive%20-%20screenshots/Daylio%20Screen%20Shots.jpg",
+   "pkg": "net.daylio",
+   "vc": 245,
+   "updated": "2026-12-05",
+   "ts": 1796512510441,
+   "badge": "Nuevo"
+  },
+  {
    "id": "myfitnesspal-pro",
    "name": "MyFitnessPal Pro",
    "version": "26.47.0",
