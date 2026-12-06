@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "nova-launcher-pro",
+   "name": "Nova Launcher Pro",
+   "version": "9.0.4",
+   "type": "app",
+   "cat": "Personalización",
+   "icon": "https://play-lh.googleusercontent.com/HP3T4XKBBeg9NG8zC06ETc6_hywjnboZup7OXSTjBIQ5LnpEtTLZpPx6FiQBlQLDQXQCzdGF2xtqpok9VSDDHAo",
+   "size": "42.10 MB",
+   "rating": 4.8,
+   "desc": "Tu pantalla de inicio a tu manera\n\n🎁 Haz aún más con Nova Launcher Prime\nDesbloquea todo el potencial de Nova Launcher con Nova Launcher Prime.\n• Gestos: Desliza, pellizca, toca dos veces y más en la pantalla de inicio para ejecutar comandos personalizados.\n• Grupos del cajón de apps: Crea pestañas o carpetas personalizadas en el cajón de aplicaciones para una organización total.\n• Ocultar apps: Oculta aplicaciones del cajón de apps sin desinstalarlas.\n• Gestos personalizados en íconos: Desliza hacia arriba o abajo en los íconos de la pantalla de inicio para ser más productivo sin ocupar más espacio.\n• …y más. Más efectos de desplazamiento, insignias de notificación y otros.\n\n――――――――――\n\nNova Launcher Prime actúa como una licencia para desbloquear estas funciones en la aplicación gratuita Nova Launcher. Debes instalar Nova Launcher primero.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/z9o37of3ndxo"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher.prime",
+   "mod": true,
+   "shots": [],
+   "cover": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2022/07/Hands-on-Nova-Launcher-8-beta-hero-wm.jpg",
+   "pkg": "com.teslacoilsw.launcher",
+   "vc": 90400,
+   "updated": "2026-12-06",
+   "ts": 1796582732810,
+   "badge": "Nuevo"
+  },
+  {
    "id": "mp-manager-pro",
    "name": "MP Manager Pro",
    "version": "1.1.2",
