@@ -1,6 +1,38 @@
 {
  "apps": [
   {
+   "id": "far-cry-3",
+   "name": "Far Cry 3",
+   "version": "0.3.12",
+   "type": "juego",
+   "cat": "Acción",
+   "icon": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/7dfaa9c3-48ad-47b0-8b1c-1fd103d9e81a/d70tq9c-bf817d26-0a64-441c-ba37-a5f8b83cceaa.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi83ZGZhYTljMy00OGFkLTQ3YjAtOGIxYy0xZmQxMDNkOWU4MWEvZDcwdHE5Yy1iZjgxN2QyNi0wYTY0LTQ0MWMtYmEzNy1hNWY4YjgzY2NlYWEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.or2p8IXUJD2kYFL5NJWU0NCbErgd_sqfzDlmaHAUSto",
+   "size": "7 GB",
+   "rating": 4.3,
+   "desc": "El protagonista es Jason Brody, quien durante un viaje de paracaidismo con un grupo de amigos y familiares, aterrizan en las ficticias islas Rook —un archipiélago tropical, situado en el sudeste asiático—, pero son capturados por un grupo de piratas liderados por Vaas Montenegro, uno de los principales antagonistas.[1] Jason escapa del lugar con la ayuda de su hermano mayor, Grant, a quien Vaas asesina con un disparo en el cuello. Posteriormente, decide convertirse en un guerrero —con la ayuda de la tribu Rakyat nativa de las islas—, con el fin de rescatar a sus amigos capturados y salir finalmente del lugar.[1] El mapa ofrece un mundo abierto, por lo que el jugador puede explorar diferentes lugares, cazar animales, recolectar plantas para crear recetas, conquistar territorios enemigos, entre otras actividades.[3] También dispone de misiones secundarias y minijuegos para mejorar habilidades y conseguir dinero extra.[4] Además, cuenta con elementos de un juego de rol como el árbol de habilidades y la experiencia, esta última con varios niveles de mejora para el personaje.[4][5]\n\nUbisoft Montreal colaboró con el equipo de desarrollo global de su homónimo, incluidos Massive Entertainment, Ubisoft Shanghai, Ubisoft Bucarest, Ubisoft Reflections y Red Storm Entertainment. El desarrollo del juego se reinició parcialmente en 2010, tras la salida de varios empleados del personal creativo.[6] El equipo evaluó la retroalimentación de Far Cry 2 e identificó las áreas que necesitaban mejorar o eliminar.[7] El diseño de la isla requirió un arduo esfuerzo por parte del personal; Jamie Keen, principal responsable, lo describió como «el segundo personaje más importante».[8]",
+   "modinfo": "1. Descargar el APK y los datos del juego.\n\n2. Descomprimir los datos con ZArchiver.\n\n3. Instalar el APK, abrir el juego y entrar en «Game Files».\n\n4. Pulsar en «Choose Folder» y seleccionar la primera opción (Carpeta).\n\n5. Seleccionar la carpeta descomprimida «Far Cry 3», pulsar en «Usar esta carpeta» y luego en «Permitir».\n\n6. Pulsar en «Установить» (Instalar) y esperar a que finalice la instalación de los datos.\n\n7. Regresar al menú principal y pulsar en «New Game» para comenzar a jugar.\n\nCómo cambiar el idioma de los textos y subtítulos:\n\nSi los textos del juego aparecen en ruso, cierra completamente el juego y vuelve a abrirlo. En el menú principal, entra en «Settings» → «Language».\n\nEn la opción «Text Language», aunque ya aparezca seleccionado tu idioma de preferencia, cambia a otro idioma y vuelve a seleccionar el que deseas utilizar. De esta manera, el juego aplicará correctamente el idioma de los menús, textos y subtítulos.\n\nNota: Las voces del juego están en ruso, pero los textos y subtítulos pueden configurarse en español u otros idiomas disponibles.\n\nRequisitos:\n\nProcesador ARM64 (64 bits).\nAproximadamente 5 GB adicionales de espacio libre para la instalación.\nSe recomienda un dispositivo de gama alta.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://www.mediafire.com/file/w9lclfixlt9i6b3/Far+Cry+3+Mobile_v0.3.12.apk/file"
+    },
+    {
+     "label": "Descargar DATOS",
+     "url": "https://des.apkgstore.co/Far%20Cry%203.zip"
+    }
+   ],
+   "play": "",
+   "mod": false,
+   "shots": [
+    "img/far-cry-3-1796599763547-0.jpg",
+    "img/far-cry-3-1796599765936-1.jpg"
+   ],
+   "cover": "https://assets.nuuvem.com/image/upload/v1/products/557dba4769702d0a9c4e1100/sharing_images/fiiagivo3esgd94pbjcj.jpg",
+   "updated": "2026-12-06",
+   "ts": 1796599768007,
+   "badge": "Nuevo"
+  },
+  {
    "id": "nova-launcher-pro",
    "name": "Nova Launcher Pro",
    "version": "9.0.4",
