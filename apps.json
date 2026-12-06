@@ -1,6 +1,36 @@
 {
  "apps": [
   {
+   "id": "mp-manager-pro",
+   "name": "MP Manager Pro",
+   "version": "1.1.2",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://www.farsroid.com/wp-content/uploads/MP-Manager-Logo.webp",
+   "size": "24.25 MB",
+   "rating": 4.9,
+   "desc": "Un administrador de archivos gratuito de doble panel con Material Design para Android, centrado en APK y con el objetivo de ser una alternativa de código abierto a MT Manager.",
+   "modinfo": "✅ Alternativa a MT manager\n✅ Más potente",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/ju7ex2rlxfvz"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [
+    "img/mp-manager-pro-1796541302425-0.jpg",
+    "img/mp-manager-pro-1796541305412-1.jpg",
+    "img/mp-manager-pro-1796541307569-2.jpg"
+   ],
+   "pkg": "io.github.abdurazaaqmohammed.MPManager",
+   "vc": 13,
+   "updated": "2026-12-06",
+   "ts": 1796541309520,
+   "badge": "Nuevo"
+  },
+  {
    "id": "daylio-pro",
    "name": "Daylio Pro",
    "version": "1.73.0",
