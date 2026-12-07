@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "going-balls-mod",
+   "name": "Going Balls MOD",
+   "version": "3.49",
+   "type": "juego",
+   "cat": "Casual",
+   "icon": "https://play-lh.googleusercontent.com/yfk8P6GqBURMyb9Emb0mwSPBY39jntwfX_a2e4wTEH7nS9C0rgV4SNemVAgsjQjMGqphq2h3OOgI1xHx24WEmQ=w240-h480-rw",
+   "size": "199.04 MB",
+   "rating": 4.5,
+   "desc": "Ponte a prueba en una plataforma de bolas rodantes llena de desafíos inesperados.\n\nGoing Balls: ¡El desafío definitivo de velocidad y equilibrio! 🚀\n\n¿Listo para un juego de carreras a toda velocidad que pone a prueba tus reflejos y tu dominio de la física? ¡Descarga Going Balls hoy mismo y vive la aventura arcade más emocionante para móviles! Únete a millones de jugadores de todo el mundo en este adictivo éxito hipercasual.\n\n¿Qué es Going Balls? ⚽️🏃‍♂️\n\nGoing Balls es un emocionante juego de pelota de ritmo rápido donde tu objetivo principal es controlar una pelota rodante y guiarla de forma segura hasta la meta en pistas cada vez más difíciles. Es la combinación perfecta de un juego de puzles de precisión y un desafío de velocidad trepidante.\n\nCómo jugar:\nDesliza la pantalla para controlar la velocidad y la dirección de tu pelota. Domina el arte del equilibrio mientras recorres caminos estrechos, esquivas obstáculos inesperados (¡desafío!) y recoges monedas 💰 para desbloquear nuevas pelotas y entornos. ¡Los sencillos controles esconden una profunda experiencia arcade basada en la habilidad!\n\nCaracterísticas principales: ¡La aventura rodante definitiva! 🚧",
+   "modinfo": "✅ SIN ANUNCIOS\n✅ MUCHO DINERO",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/voy0qc43d7oc"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.pronetis.ironball2",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.pronetis.ironball2",
+   "vc": 299,
+   "updated": "2026-12-06",
+   "ts": 1796605673007,
+   "badge": "Nuevo"
+  },
+  {
    "id": "far-cry-3",
    "name": "Far Cry 3",
    "version": "0.3.12",
