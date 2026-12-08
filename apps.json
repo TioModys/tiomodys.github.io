@@ -1,6 +1,35 @@
 {
  "apps": [
   {
+   "id": "kawaii-animes-pro",
+   "name": "Kawaii Animes Pro",
+   "version": "2.1.4",
+   "type": "app",
+   "cat": "Entretenimiento",
+   "icon": "https://play-lh.googleusercontent.com/OaloPNM_gy-xoXsjDYOBfNMVG9_tL2lNNXKnomBE1YfKp_riqpkulyZKn36ljAtUmwrC8ibwelPsuTbP790EqA=s0-br30",
+   "size": "26.43 MB",
+   "rating": 2.8,
+   "desc": "Recibe información sobre tus series favoritas.\n\nRecibe información de manera regular sobre tus estrenos favoritos, diariamente recibirás nuevo contenido para que estés al día.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/799o7v639br9"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.kawaiianimes.streamanimes",
+   "mod": true,
+   "shots": [
+    "img/kawaii-animes-pro-1796710879529-0.jpg",
+    "img/kawaii-animes-pro-1796710881934-1.jpg",
+    "img/kawaii-animes-pro-1796710884153-2.jpg"
+   ],
+   "pkg": "com.darkdeveloper.kawaiianimes",
+   "vc": 29,
+   "updated": "2026-12-08",
+   "ts": 1796710886001,
+   "badge": "Nuevo"
+  },
+  {
    "id": "calimoto-pro",
    "name": "calimoto Pro",
    "version": "2026.12.1",
