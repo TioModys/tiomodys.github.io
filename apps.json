@@ -2188,9 +2188,9 @@
   {
    "id": "tiktok-pro",
    "name": "TikTok Pro",
-   "version": "47.5.4",
+   "version": "48.1.4",
    "type": "app",
-   "cat": "Social y comunicación",
+   "cat": "Entretenimiento",
    "icon": "https://sf-static.tiktokcdn.com/obj/eden-sg/uhtyvueh7nulogpoguhm/tiktok-icon2.png",
    "size": "484.46 MB",
    "rating": 4.1,
@@ -2199,15 +2199,17 @@
    "downloads": [
     {
      "label": "Descargar APK",
-     "url": "https://1024terabox.com/s/1w2EKFyPvFvZbAv6vk-K8OQ"
+     "url": "https://send.now/z9j7f8y0p53b"
     }
    ],
    "play": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
    "mod": true,
    "shots": [],
-   "updated": "2026-11-08",
-   "ts": 1794122191684,
-   "badge": "Nuevo"
+   "pkg": "com.zhiliaoapp.musically",
+   "vc": 2024801029,
+   "updated": "2026-12-08",
+   "ts": 1796713961236,
+   "badge": "Actualizado"
   },
   {
    "id": "duolingo-aprende-idiomas-pro",
