@@ -1903,7 +1903,7 @@
   {
    "id": "airbrush-pro",
    "name": "Airbrush Pro",
-   "version": "8.21.0",
+   "version": "8.21.5",
    "type": "app",
    "cat": "Fotografía y video",
    "icon": "https://cdn.aptoide.com/imgs/d/7/e/d7e6845788488911876f4e99e30a8197_icon.png",
@@ -1913,16 +1913,16 @@
    "downloads": [
     {
      "label": "DESCARGA APK",
-     "url": "https://send.now/apa4dieslw92"
+     "url": "https://send.now/j6fyxg4ixl2t"
     }
    ],
    "play": "https://play.google.com/store/apps/details?id=com.magicv.airbrush",
    "mod": true,
    "shots": [],
    "pkg": "com.magicv.airbrush",
-   "vc": 108200000,
-   "updated": "2026-11-27",
-   "ts": 1795789534808,
+   "vc": 108200500,
+   "updated": "2026-12-07",
+   "ts": 1796705861855,
    "badge": "Actualizado"
   },
   {
