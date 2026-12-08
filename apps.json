@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "calimoto-pro",
+   "name": "calimoto Pro",
+   "version": "2026.12.1",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://yt3.googleusercontent.com/6OaWvjMcdhLCDZWmonX0DTBp2Js1i_znMtVLbD5el12k8LEpCyf-5hHPKNygzx33Jd0jBery=s900-c-k-c0x00ffffff-no-rj",
+   "size": "138.88 MB",
+   "rating": 4.5,
+   "desc": "Navegación, planificación y tracking para motociclistas, ¡también sin conexión!\n\n¡Únete a más de tres millones de motociclistas y comienza tu aventura con calimoto ahora! Planifica rutas con una sola aplicación, navega, guarda tus viajes y déjate inspirar por otros moteros.\n\n¡Experimenta la diversión de conducir en las carreteras más sinuosas del mundo! Con nuestro algoritmo de curvas único y el mapa especial para motocicletas, siempre encontrarás la ruta perfecta para ti. Puedes planificar, guardar y comenzar a conducir con el planificador de circuitos de manera muy sencilla. \n\nTop 5 funciones de calimoto\n1. Planificador de rutas: Crea rutas individuales y circuitos, en el mapa de la aplicación y en la web.\n2. Navegación por voz giro a giro: Con alteras de zonas peligrosas\n3. Puntos de interés (PDI): Agrega gasolineras, restaurantes, puntos de encuentro para motociclistas y más a tu ruta.\n4. Función GPX: Importa rutas planificadas y recorridas desde dispositivos de navegación a la aplicación.\n5. Mapas sin conexión: Guarda mapas en tu móvil y navega incluso sin conexión.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/vy6spkorjxhe"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.calimoto.calimoto",
+   "vc": 635,
+   "updated": "2026-12-07",
+   "ts": 1796698042699,
+   "badge": "Nuevo"
+  },
+  {
    "id": "going-balls-mod",
    "name": "Going Balls MOD",
    "version": "3.49",
