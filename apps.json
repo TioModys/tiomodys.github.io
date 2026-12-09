@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "meme-generator-pro",
+   "name": "Meme Generator Pro",
+   "version": "4.6885",
+   "type": "app",
+   "cat": "Entretenimiento",
+   "icon": "https://play-lh.googleusercontent.com/DK7aQ7tXOAbG5lz7t7Q7rwkq8UpJ1SUiQUT5brACDf0qT__dcWqiJs-a56ELtwOu7wXIsdI6ZEgPJ4-8r7qG",
+   "size": "82.03 MB",
+   "rating": 4.6,
+   "desc": "Presentamos Meme Generator: ¡Tu mejor compañero para crear memes!\n\n¿Estás listo para sumergirte en el mundo de los memes y convertirte en un maestro de los memes? No busques más: Meme Generator es la app ideal para los entusiastas de los memes y para cualquiera que quiera empezar a explorar este mundo.\n\nCaracterísticas principales de Meme Generator:\n🚀 Un tesoro de plantillas: Explora una vasta colección de más de 2000 plantillas de memes de alta calidad, cuidadosamente categorizadas para tu comodidad. Desde memes clásicos hasta las últimas tendencias, ¡lo tenemos todo!\n\n📷 Desata tu creatividad: Crea memes totalmente personalizados con tus propias imágenes o GIFs. Toma el control con diseños personalizados, incluyendo opciones como pósteres desmotivadores, collages o memes de noticias de última hora.\n\n🎉 Diversión GIF: Sumérgete en el mundo de los memes GIF con acceso a la extensa base de datos de GIFs de Klipy. ¡Tu experiencia con los memes nunca volverá a ser la misma!\n\n🔄 Contenido nuevo cada semana: Disfruta de actualizaciones semanales de contenido de la comunidad y mantente siempre al día con las últimas tendencias virales.\n\n📲 Comparte y guarda: Comparte fácilmente tus creaciones con tus amigos a través de cualquier app en tu dispositivo o guárdalas en tu galería para reírte un rato.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/12i9jfid5sif"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.zombodroid.MemeGenerator",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.zombodroid.MemeGenerator",
+   "vc": 46823,
+   "updated": "2026-12-08",
+   "ts": 1796792427237,
+   "badge": "Nuevo"
+  },
+  {
    "id": "audio-mack-pro",
    "name": "Audio­mack Pro",
    "version": "8.12.1",
