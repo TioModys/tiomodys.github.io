@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "audio-mack-pro",
+   "name": "Audio­mack Pro",
+   "version": "8.12.1",
+   "type": "app",
+   "cat": "Música y audio",
+   "icon": "https://img.utdstc.com/icon/70d/1b7/70d1b771126f8136ba59e59b90fe8df4a5c69937dc703ccf6d4ca970939d4574:600",
+   "size": "66.17 MB",
+   "rating": 4.8,
+   "desc": "Descarga canciones, transmite música sin data, crea playlists ilimitadas\n\n¡Transmite y descarga las mejores canciones, álbumes y playlists nuevas, gratis y reprodúcelas sin conexión de datos! Explora música de las principales categorías como Música Urbana, Regional Mexicano, Tropical, y Pop en Audiomack, la aplicación de música gratis. ¡Descarga canciones e incluso escúchalas sin conexión, y sin usar tus datos!\n\nAudiomack ofrece transmisión y acceso a la descarga gratuita de las canciones más recientes y populares, todo a tu alcance. Nuestra función de descarga de música gratis te permite reproducir tus canciones favoritas sin conexión, y nuestra sección patentada \"Tendencias\" te muestra los mejores álbumes y canciones que están de moda en este momento.\n\nFUNCIONES CLAVE \n• Busca y transmite música y mixtapes nuevos o de tendencia. Sé el primero de tus amigos en estar al tanto de lo más reciente.\n• Descarga canciones y álbumes para escucharlos sin conexión y sin datos.\n• Escucha y transmite sin límites: reproduce toda la música urbana, regional mexicana, electrónica, Pop y Tropical que tu quieras.\n• Marca canciones, álbumes y playlists como favoritos y busca, explore y aleatoriza tu colección favorita fácilmente.\n• Explora playlists seleccionadas por expertos por moods, géneros y mucho más.\n• Crea tus propias playlists ilimitadas.\n• Sigue a tus artistas, productores y creadores de tendencias favoritos, incluyendo Bad Bunny, Karol G, Grupo Firme, Rauw Alejandro, Tainy y más.\n• Disfruta una experiencia sin anuncios por solo $4.99 al mes, o síguela usando gratis para siempre\n• Disfrute de Audiomack en todas las plataformas, incluidas Wear OS y Android Auto",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/g99z2e9c8wtb"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.audiomack",
+   "mod": true,
+   "shots": [],
+   "cover": "https://i.audiomack.com/audiomack/e1d89a28d5.webp?width=1000",
+   "pkg": "com.audiomack",
+   "vc": 33943,
+   "updated": "2026-12-08",
+   "ts": 1796785265899,
+   "badge": "Nuevo"
+  },
+  {
    "id": "kawaii-animes-pro",
    "name": "Kawaii Animes Pro",
    "version": "2.1.4",
