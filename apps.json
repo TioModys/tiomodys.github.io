@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "bettersleep-pro",
+   "name": "BetterSleep Pro",
+   "version": "26.22",
+   "type": "app",
+   "cat": "Salud y fitness",
+   "icon": "https://play-lh.googleusercontent.com/vHxNwsK4O9PAEPKzBeJZQfvDTyDjR4pVX0_Zoy_9FCTBZBX6nPIoG5SSYmi8JyShYTogIJvGpYJVj1IGbBvcBw",
+   "size": "349.26 MB",
+   "rating": 4.7,
+   "desc": "Relajarse con sonidos, meditaciones, música calma, ruidos blancos y cuentos\n\nRelax Melodies se convertirá en BetterSleep.\n\nDuerme mejor. Siéntete mejor.\nBetterSleep te ayuda a comprender y mejorar tu sueño con un monitor de sueño, sonidos premium y contenido guiado que seleccionamos solo para ti. Un sueño hecho realidad.\n\nRecomendada por reconocidos médicos, neuropsicólogos y expertos del sueño, y validada por millones de usuarios de todo el mundo. El 91% de los oyentes dicen que durmieron mejor después de usar BetterSleep durante apenas una semana.\n\nContenido de audio premium\nDuérmete sin problemas, disfruta de un descanso profundo y desarrolla hábitos de sueño duraderos con paisajes sonoros, historias narradas, hipnosis y meditaciones que funcionan y se ajustan a tus necesidades.\n- Monitor de sueño\nMonitorea tu sueño, comprende cómo funciona y aprovecha nuestras propuestas prácticas para mejorarlo.\n- Ciencia del sueño\nAccede a información avalada por la ciencia acerca de tus necesidades de sueño particulares y tu cronotipo personal.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/59qynxwmyu66"
+    }
+   ],
+   "play": "https://play-lh.googleusercontent.com/vHxNwsK4O9PAEPKzBeJZQfvDTyDjR4pVX0_Zoy_9FCTBZBX6nPIoG5SSYmi8JyShYTogIJvGpYJVj1IGbBvcBw",
+   "mod": true,
+   "shots": [],
+   "pkg": "ipnossoft.rma.free",
+   "vc": 27237,
+   "updated": "2026-12-11",
+   "ts": 1796990450239,
+   "badge": "Nuevo"
+  },
+  {
    "id": "fl-studio-mobile-pro",
    "name": "FL Studio Mobile Pro",
    "version": "5.0.7",
