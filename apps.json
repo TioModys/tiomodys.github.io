@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "fl-studio-mobile-pro",
+   "name": "FL Studio Mobile Pro",
+   "version": "5.0.7",
+   "type": "app",
+   "cat": "Música y audio",
+   "icon": "https://play-lh.googleusercontent.com/oCCHy1plWnAAPpG9eUK0QGsQtqdLh8geQh7WTnYnUI2H8ELqFH1IGrrc0wo5-qIiIUgMvldCC0EIAwWAZkc9",
+   "size": "360.45 MB",
+   "rating": 4,
+   "desc": "Produce, escribe, crea ritmos y mezcla sobre la marcha.\n\nFL Studio Mobile te permite producir, componer, crear ritmos y mezclar cuando quieras y donde quieras, desde tu teléfono, tableta o Chromebook, con actualizaciones gratuitas de por vida.\n\nEmpieza tu ritmo con los sonidos integrados: Explora miles de sonidos en FL Studio Mobile y crea la base de tu ritmo.\n\nCompón tu melodía: Toca las notas directamente en el Piano Roll, con control total sobre el tono, la duración y la velocidad.\n\nMoldea tu sonido: Dale vida a tu música con efectos creativos como Tape Stop, Wow and Flutter, Waveshaper y Stereo Spreader.\n\nDale el toque final a tu pista: Los controles avanzados del mezclador te permiten ajustar y añadir los últimos retoques a tu pista.\n\n*CARACTERÍSTICAS PRINCIPALES*\n- 8 instrumentos, incluyendo: MiniSynth, DW Sampler, GMSynth, Transistor Bass, SuperSaw, Slicer, 3x Osc, Drums\n- Más de 1000 sonidos, incluyendo: Bajos, Campanas, Teclados, Plucks, Pads, Leads y más\n- Más de 30 efectos, incluyendo: Reverb, Tape Delay, Autoduck, Leveller, Compressor, Limiter, Distortion, Gate, Multiband Compressor, Filter, Param and Graphic EQ, Stereorizer, Spacer, Chorus, Flanger, Phaser, Tuner, Waveshaper, Tape Stop, Wow & Flutter, Tremolo y más.\n- Herramientas de mezcla, incluyendo: Silencio por pista, Solo, Nivel de envío, Panorama y Ajuste de volumen\n- Captura voces o instrumentos reales y organízalos en tu pista con la grabación de audio. Graba voces y mantén una afinación perfecta o transforma tu voz en tiempo real con Pitcher 2.\n- Estira y cambia el tono del audio con precisión: ajusta el tempo y el tono de forma independiente manteniendo la sincronización perfecta.\n\n- Crea acordes increíbles sin complicaciones. El teclado de acordes te ayuda a crear armonías y progresiones al instante.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/1r5u4atxuic4"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.imageline.FLM",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.imageline.FLM",
+   "vc": 3070250,
+   "updated": "2026-12-10",
+   "ts": 1796967714313,
+   "badge": "Nuevo"
+  },
+  {
    "id": "meme-generator-pro",
    "name": "Meme Generator Pro",
    "version": "4.6885",
