@@ -658,27 +658,27 @@
   {
    "id": "sygic-pro",
    "name": "Sygic Pro",
-   "version": "26.7.1",
+   "version": "26.7.2",
    "type": "app",
    "cat": "Productividad",
    "icon": "https://play-lh.googleusercontent.com/CNXtTMcz7zsYu3W9K4ALxGE3HGH4ZUKZS2WhMjvkEFcC1rKzvn_Jv8RCo5JcVPQPHC8_5R54P_c-U0ss_8hu6w=s256-rw",
-   "size": "162.04 MB",
+   "size": "163.26 MB",
    "rating": 4.8,
    "desc": "Navegación GPS: Mapas offline, Android Auto, Tráfico, Radares & Motorbike Mode.\n\nSygic GPS Navigation & Maps es una innovadora aplicación de navegación GPS con mapas sin conexión actualizados mensualmente y con alertas de tráfico y de radares de velocidad precisas, ambas actualizadas en tiempo real.Ya tiene la confianza de más de 200 millones de conductores de todo el mundo. Los mapas 3D sin conexión se guardan en el teléfono para que la navegación GPS se pueda utilizar sin conexión a Internet. Actualizamos los mapas gratuitamente varias veces al año para que siempre pueda confiar en Sygic GPS Navigation.\n\nNAVEGUE A CUALQUIER LUGAR, INCLUSO SIN UNA CONEXIÓN A INTERNET\n• Mapas sin conexión de todos los países del mundo, gracias a TomTom y a otros proveedores \n• Actualizaciones de mapas gratis varias veces al año\n• Navegación GPS guiada por voz con direcciones precisas e indicación hablada de los nombres de las calles\n• Millones de puntos de interés (PDI)\n• Navegación GPS para peatones con direcciones para caminar y atracciones turísticas (PDI)\n\nESCAPE DEL TRÁFICO\n•Evite los atascos de tráfico gracias a la información del tráfico en tiempo real más precisa con datos recopilados de más de 200 millones de usuarios de todo el mundo*\n\nCONECTIVIDAD DEL ANDROID AUTO\n• Solo tiene que conectar su móvil con la pantalla de su coche y prestar atención a la carretera \n• Puede usar la pantalla táctil, los mandos o los botones del coche para controlar la aplicación \n\nCONDUZCA CON SEGURIDAD\n• Funciones avanzadas de seguridad para que conducir por territorios desconocidos sea más fácil\n• Avisos de límites de velocidad que muestran el límite de velocidad actual y los futuros cambios de los límites de velocidad \n• El asistente para cambio de carril le guía por el carril correcto\n• Head-up Display (HUD) proyecta la navegación en el parabrisas del coche para que la conducción nocturna sea más segura**\n• Reconocimiento de señales detecta los límites de velocidad de las señales de tráfico durante la conducción\n• La Dashcam graba la carretera y automáticamente guarda el vídeo en caso de accidente** \n• Navegación Real View es una función de realidad aumentada para disfrutar de una experiencia de conducción mejor y más segura**\n• Cockpit indica el rendimiento de su vehículo en tiempo real.**\n• El uso compartido de la ruta en tiempo real le permite compartir su hora de llegada prevista y posición actual en un mapa*",
    "downloads": [
     {
      "label": "Descargar APK",
-     "url": "https://send.now/y9j9m6ogq03z"
+     "url": "https://send.now/z2f65hlvzc2r"
     }
    ],
    "play": "https://play.google.com/store/apps/details?id=com.sygic.aura",
    "mod": true,
    "shots": [],
    "pkg": "com.sygic.aura",
-   "vc": 272607010,
-   "updated": "2026-11-29",
-   "ts": 1796003637485,
-   "badge": "Nuevo"
+   "vc": 272607020,
+   "updated": "2026-12-11",
+   "ts": 1796998224074,
+   "badge": "Actualizado"
   },
   {
    "id": "365scores-pro",
