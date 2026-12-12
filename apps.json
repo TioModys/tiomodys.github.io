@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "sonicdash",
+   "name": "SonicDash",
+   "version": "10.9.0",
+   "type": "juego",
+   "cat": "Carreras",
+   "icon": "https://static.wikia.nocookie.net/sonic/images/1/1c/SonicDashIcon.png/revision/latest/thumbnail/width/360/height/360?cb=20211101230821",
+   "size": "264.76 MB",
+   "rating": 4.8,
+   "desc": "¡Pon a prueba tus reflejos! Velocidad y acción sin fin.\n\n¡La acción endless runner nunca ha sido tan rápida como en Sonic Dash! Siente la velocidad en esta aventura para dispositivos móviles mientras recorres divertidas pistas en 3D con Sonic the Hedgehog, Knuckles, Tails, Shadow y muchos más. Recoge anillos, supera obstáculos desafiantes, haz un spin dash contra los Badniks y enfréntate a jefes épicos en este veloz juego de carreras de SEGA.\n\n🎮 ¿Qué hace de Sonic Dash el juego endless runner definitivo?\n\nSonic Dash combina la emoción de las carreras interminables con la acción clásica de Sonic:\n• Carreras en 3D a toda velocidad – recorre divertidos circuitos con controles fáciles de usar.\n• Pistas inspiradas en Sonic – corre por Green Hill Zone, Beach Zone, Sky Sanctuary Zone y muchas más.\n• Acción a toda velocidad – corre, salta, esquiva y haz spin dash a través de desafiantes circuitos.\n• Jugabilidad endless runner – disfruta de una carrera casual y divertida o intenta superar tu mejor puntuación.\n\n👥 ¿A quién está dirigido Sonic Dash?\n\nSonic Dash es perfecto para:\n• Fans de los juegos endless runner y de carreras divertidas que buscan acción rápida en dispositivos móviles.\n• Jugadores a los que les gusta correr, competir, saltar, recoger objetos y luchar.\n• Fans de Sonic que disfrutan de sus personajes, mundos, enemigos y aventuras clásicas.\n\n⚡ ¿Qué personajes de Sonic puedes desbloquear?\n\n¡Colecciona tarjetas de personajes y desbloquea a tus héroes favoritos de Sonic!\n• Juega como Sonic, Shadow, Tails, Knuckles, Amy y muchos más.\n• Colecciona tarjetas de personajes para desbloquear nuevos personajes de Sonic.\n• Sube de nivel a tus personajes y mejora sus habilidades para correr, competir y saltar.\n• Vive aventuras a toda velocidad junto a Sonic y sus amigos.\n\n🏆 ¿Cómo conseguir puntuaciones más altas y ganar recompensas?\n\nPon a prueba tus habilidades para correr:\n• Recoge Anillos y recorre los circuitos a una velocidad increíble.\n• Esquiva obstáculos, salta sobre peligros y haz spin dash contra los Badniks.\n• Supera tus mejores puntuaciones y afronta desafíos para batir récords.\n• Consigue puntos y recompensas mientras avanzas en tu aventura endless runner.",
+   "modinfo": "✅ Dinero ilimitado.\n✅ Sin anuncios.\n\nNOTA: ¡Las monedas aumentan al gastarse!",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/82loc1kha9te"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.sega.sonicdash",
+   "mod": true,
+   "shots": [],
+   "cover": "https://play-lh.googleusercontent.com/XiAVkHa4qHWTI2zljR4snSbHr8NDPmP5W9i4aeFCohCo_sZld9-YQ6FodWrgXwbLmeqD2r91_JHmlNH3rUq0lQ=w526-h296-rw",
+   "pkg": "com.sega.sonicdash",
+   "vc": 1726932870,
+   "updated": "2026-12-12",
+   "ts": 1797055954801,
+   "badge": "Nuevo"
+  },
+  {
    "id": "angry-birds-friends",
    "name": "Angry Birds Friends",
    "version": "14.10.0",
