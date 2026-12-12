@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "angry-birds-friends",
+   "name": "Angry Birds Friends",
+   "version": "14.10.0",
+   "type": "juego",
+   "cat": "Estrategia",
+   "icon": "https://play-lh.googleusercontent.com/lyHIzeM5VoVug8ZYpN5u50EQUlMNxcHFfFLDbnh_4aAdWsjlJ4rDb2g0uloo6zkFLfOJKHjFSUZ6egO6bXh6=s0-br30",
+   "size": "128.92 MB",
+   "rating": 4.6,
+   "desc": "¡Los Angry Birds originales con tirachinas y clásicos puzles de física!\n\nAngry Birds Friends trae de vuelta la clásica experiencia de rompecabezas de física que ya conoces y amas. Si te preguntas \"¿Dónde puedo jugar Los Angry Birds originales?\", has llegado al lugar indicado.\n\nSumérgete en la auténtica jugabilidad con tirachinas de 2009, con física pura y destrucción de torres, tal como lo recuerdas.\n\nPrepara tu tirachinas, revienta a los cerdos malos y domina la trayectoria perfecta. La mecánica principal permanece intacta, ofreciendo la auténtica experiencia de Angry Birds.\n\n¿Para quién es Angry Birds Friends?\n\n• Buscadores de nostalgia: para cualquiera que se pregunte \"¿cómo juego Los Angry Birds originales?\", esto ofrece exactamente esa sensación retro.\n\n• Maestros de los rompecabezas: perfecto para jugadores que anhelan juegos de rompecabezas de física pura y quieren dominar la física y planificar la trayectoria perfecta.\n\n• Perfeccionistas: diseñado para los fanáticos que buscan la gloria de las 3 estrellas y que no se rendirán hasta que todos los cerdos verdes hayan reventado y cada lanzamiento de tirachinas sea perfecto.\n\n¿Qué ofrece este juego clásico?\n\n• La fórmula original: experimenta la mecánica clásica donde la madera, el vidrio y la piedra se rompen exactamente según tu ángulo de lanzamiento.\n\n• Rompecabezas nuevos e infinitos: pon a prueba tu cerebro con más de 35 niveles de tirachinas completamente nuevos y diseñados a mano que se agregan a tu rotación de juegos de Angry Birds cada semana.\n\n• La bandada clásica: usa a Red, Chuck, Bomb, Matilda y al resto de los pájaros para causar la máxima destrucción.\n\n¿Cómo jugar y ganar?\n\n• Domina la física: tira de tu tirachinas, apunta y suelta para dañar los puntos débiles estructurales, dejando que el motor auténtico haga el resto en este clásico juego de rompecabezas de física.\n\n• Desata tu bandada: el éxito requiere conocer las fortalezas de cada pájaro. Usa a Los Blues para romper vidrios, a Chuck para atravesar madera y a Bomb para destruir piedras pesadas. ¡Igual que en Los Angry Birds originales!\n\n• Arrasa en los Torneos semanales: pon a prueba tu estrategia en el modo de juego más popular. Resuelve nuevos rompecabezas de Torneos analizando las estructuras y encontrando el camino más eficiente y con mayor puntuación hacia la victoria en tu juego de Angry Birds favorito.",
+   "modinfo": "✅ Impulsores ilimitados/desbloqueados.\n\nNOTA: ¡La cantidad de potenciadores no disminuyen al gastarlos!",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/65fm1sqpurfv"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.rovio.angrybirdsfriends",
+   "mod": true,
+   "shots": [],
+   "cover": "https://www.angrybirds.com/wp-content/uploads/2022/05/FRIENDS_Key_Art_AE_endpage.jpg",
+   "pkg": "com.rovio.angrybirdsfriends",
+   "vc": 431361,
+   "updated": "2026-12-11",
+   "ts": 1797052121749,
+   "badge": "Nuevo"
+  },
+  {
    "id": "bettersleep-pro",
    "name": "BetterSleep Pro",
    "version": "26.22",
