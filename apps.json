@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "hole-io",
+   "name": "Hole.io",
+   "version": "2.59.3",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=1200,height=1200,fit=cover,f=png/6a2eb719b17f667cda6680a8bb2f4e40/hole-io-logo.jfif",
+   "size": "288.61 MB",
+   "rating": 4.2,
+   "desc": "¡Bienvenido a Hole.io, el juego increíblemente satisfactorio de devorar el mundo jugado por millones! Irrumpe en la bulliciosa Nueva York, una vieja cala pirata o una brillante metrópolis de ciencia ficción, y trágatelo todo. Coches, farolas, paradas de bus, rascacielos, ¡todo el mapa! 🌆🏴‍☠️🚀\n\nTanto si tienes cinco minutos mientras ves tu serie favorita, como si tienes una hora para relajarte antes de dormir, solo toca, desliza y contempla cómo la ciudad es absorbida por un agujero negro. Sin presión, sin estrés - solo la pura y extrañamente relajante alegría de comer todo lo que está a la vista. 😌\n\n🍔 CÓMETELO TODO\nEmpieza siendo diminuto, apenas lo suficientemente grande para tragarte un cubo de basura. Hazte enorme hasta engullir rascacielos en un solo bocado. Cuanto más creces, más derrumbas. Pura satisfacción. 🌆\n\n😌 LA PAUSA PERFECTA\nFácil de aprender, satisfactorio al instante. Juega en ráfagas cortas: café de la mañana ☕, descanso para almorzar 🥪, relajación nocturna 🌙. Un juego relajante y extrañamente reconfortante para jugadores casuales.\n\n✨ POR QUÉ TE ENCANTARÁ\n• Controles maravillosamente simples - solo desliza y muévete.\n• Jugabilidad increíblemente satisfactoria - el desmoronamiento, la succión, el crujido.\n• Mundos 3D hermosos y vibrantes llenos de detalles.\n• Gratis y fácil de amar.",
+   "modinfo": "🔥 Sin anuncios!",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/pjb63rcxiz8t"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [],
+   "pkg": "io.voodoo.holeio",
+   "vc": 24124,
+   "updated": "2026-12-12",
+   "ts": 1797137457931,
+   "badge": "Nuevo"
+  },
+  {
    "id": "sonicdash",
    "name": "SonicDash",
    "version": "10.9.0",
