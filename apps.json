@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "hollow-knight-silksong",
+   "name": "Hollow Knight Silksong",
+   "version": "1.1.0.0",
+   "type": "juego",
+   "cat": "Acción",
+   "icon": "https://cdn2.steamgriddb.com/icon/e9fc3b6e6641e69fb8cfbdfac48709ae.png",
+   "size": "1.68 GB",
+   "rating": 4.5,
+   "desc": "Aventura de acción en la que controlas a Hornet, exploras un reino misterioso, enfrentas enemigos y jefes, consigues habilidades y descubres nuevas zonas.\n\nControles táctiles y compatibilidad con mandos.\nRendimiento nativo ARM64 mediante IL2CPP.\nRenderizado con Vulkan.\nIntegración con Steam y GOG.\nSincronización de partidas guardadas en la nube.\nCompatibilidad con mods BepInEx.\nInterfaz de doble pantalla en dispositivos compatibles. \nRequisitos y funcionamiento importantes:\nNecesitas una copia legítima del juego para obtener sus archivos.\nEl APK no incluye el juego completo.\nRequiere aproximadamente 8 GB libres para el proceso de instalación y compilación.\nEl proyecto descarga herramientas adicionales para preparar el juego.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/tyqqdtszh4bs"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [],
+   "cover": "https://imgix.bustle.com/uploads/image/2025/9/3/f3eaf6f8/silksong-header-release.jpg?w=1200&h=630&fit=crop&crop=focalpoint&fm=jpg&fp-x=0.4457&fp-y=0.5657",
+   "pkg": "com.TeamCherry.HollowKnightSilksong",
+   "vc": 1,
+   "updated": "2026-12-13",
+   "ts": 1797188853142,
+   "badge": "Nuevo"
+  },
+  {
    "id": "good-pizza",
    "name": "Good Pizza",
    "version": "5.63.0",
