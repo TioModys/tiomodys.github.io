@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "good-pizza",
+   "name": "Good Pizza",
+   "version": "5.63.0",
+   "type": "juego",
+   "cat": "Simulación",
+   "icon": "https://img.utdstc.com/icon/cb5/463/cb54633f43741ca40ea541b578f6a11df1cbc5d3d1ceaa97c210a63bd5fae73b:600",
+   "size": "342.48 MB",
+   "rating": 4.8,
+   "desc": "Simulador de Pizzería\n\n¿Alguna vez te has preguntado cómo sería tener tu propia pizzería? ¡Ahora puedes saber lo que se siente gracias al nuevo juego de TapBlaze, Buena pizza, gran pizza! Esfuérzate al máximo y atiende los pedidos de tus clientes para conseguir dinero y poder mantener abierta tu pizzería. ¡Mejora tu local adquiriendo nuevos ingredientes y equipamiento para plantarle cara a tu competencia, la pizzería Alicante!\n\nCONTENIDO DESTACADO\n\n* Disfruta del programa de noticias «Pizza News Network (PNN)», una emisión exclusivamente sobre el mundo de la pizza.\n* Dispones de más de 50 clientes con pedidos y personalidades diferentes.\n* Ingredientes variados para preparar tus pizzas: pepperoni, salchichas, cebolla y mucho más.\n* Cuentas con mejoras de tu equipamiento para que puedas convertirte en el maestro de los hornos.\n* Juego divertido, simple y lleno de retos.\n* ¡Creado por pizzeros profesionales, ya que el diseñador trabajó en una pizzería durante cuatro años!\n\n¿Serás capaz de convertirte en el maestro de los hornos? ¡Solo el tiempo y tus habilidades con la pizza lo dirán!\n\nBuena pizza, gran pizza es un juego gratuito, pero puedes adquirir mejoras con dinero real.",
+   "modinfo": "✅ Mucho dinero",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/xbj3e5qeio9k"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.tapblaze.pizzabusiness",
+   "mod": true,
+   "shots": [],
+   "cover": "https://play-lh.googleusercontent.com/2svIVZbK0qjls2sIYR0CZl9ZaklkgAdJeaI7Y8z0bFddJ6XQWxRxPR8J6-8xQUcMXa_FjzhkSw_MplAoZE2lRlE=w526-h296-rw",
+   "pkg": "com.tapblaze.pizzabusiness",
+   "vc": 2430,
+   "updated": "2026-12-13",
+   "ts": 1797144865451,
+   "badge": "Nuevo"
+  },
+  {
    "id": "hole-io",
    "name": "Hole.io",
    "version": "2.59.3",
