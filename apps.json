@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "alfredcamera-pro",
+   "name": "AlfredCamera Pro",
+   "version": "2026.26.0",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://play-lh.googleusercontent.com/DErwGxHCAjLx6FSo8wk75vbT2_-5mcFNQfCkfz2jlohK0BO0G9cBocx1pYu7EykOzcd2b74sD0x0SopZ1ktjLNE",
+   "size": "56.58 MB",
+   "rating": 4.8,
+   "desc": "Tu celular viejo se convierte en cámara de seguridad, monitor de bebé y más\n\nAlfredCamera es reconocida por:\n⏩ “Me gusta Alfred” — WIRED (septiembre de 2026)\n⏩ “Usamos AlfredCamera porque es … multiplataforma y fácil de configurar” — Engadget (septiembre de 2026)\n⏩ “App de utilidades más popular” — Google Play (2019)\n⏩ “App más innovadora” — Google Play (2016)\nCitas de medios en inglés traducidas al español.\n\nMás de 90 millones de descargas en todo el mundo y 4,7 estrellas o más con más de 1 millón de reseñas en Google Play: con AlfredCamera, el celular que ya no usas se convierte en cámara de seguridad y ves tu casa en vivo desde el celular que usas todos los días, estés donde estés.\n\nSin comprar cámara y sin cables.\n\n🏠 CÁMARA DE SEGURIDAD PARA TU CASA\nPon el celular viejo en la ventana, mirando hacia tu patio, tu entrada o tu portón. Cuando la cámara detecta movimiento, te llega una alerta al momento y el video se graba. De noche, el filtro para poca luz te ayuda a ver mejor. Desde la app puedes hacer sonar la sirena o hablar con quien esté en casa. Si vives en un edificio, deja la cámara adentro, en la sala o en la cocina. Sin cables nuevos ni huecos en la pared.\n\n👵 CERCA DE TU FAMILIA\n¿Tu mamá vive sola? Instalen juntos la cámara en su casa, con su permiso, y dale un vistazo cuando quieras para saber que está bien. Ella saluda a la cámara y te escucha desde la app.\n\n🐶 CÁMARA PARA MASCOTAS\n¿Tu perro se queda solo todo el día? Con la cámara para perros ves si está dormido en el sofá o ladrando en la puerta. Llámalo por su nombre y háblale desde la app: una voz conocida lo tranquiliza. También funciona como cámara para gatos.",
+   "modinfo": "✅ VERSIÓN PRO",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/lpmkjkrx8w8h"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.ivuu",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.ivuu",
+   "vc": 7078300,
+   "updated": "2026-12-15",
+   "ts": 1797316286940,
+   "badge": "Nuevo"
+  },
+  {
    "id": "hollow-knight-silksong",
    "name": "Hollow Knight Silksong",
    "version": "1.1.0.0",
