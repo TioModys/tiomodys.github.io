@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "x-plore-file-manager-pro",
+   "name": "X-plore File Manager Pro",
+   "version": "4.52.02",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/ANtuOsdWIW2Z58FWqGfpt9u6Tau7HUox1gVDbtfX2-1pu1MpAyuGszSUq5KqY0iZqQi2GxOcAVdoD0ltW2bSow=w240-h480-rw",
+   "size": "20.71 MB",
+   "rating": 4.5,
+   "desc": "X-plore es un administrador de archivos de doble panel con vista de árbol, LAN / Root / Clouds y más.\n\nManual de la aplicación: www.lonelycatgames.com/docs/xplore\n\nCaracterísticas destacadas:\n\n● Vista de árbol de doble panel\n● Explorador de archivos raíz, FTP, SMB, Git, SQLite, Zip, Rar, 7zip y DLNA/UPnP\n● Mapa de disco: vea qué archivos ocupan más espacio en su disco - http://bit.ly/xp-disk-map\n● Acceso a almacenamiento en la nube: Google Drive, OneDrive, Dropbox, Box, WebDAV y otros\n● Transferencia de archivos SSH (SFTP) y shell SSH - http://bit.ly/xp-sftp ***\n● Reproductor de música ***\n● Administrador de aplicaciones\n● USB OTG\n● Visor de PDF\n● Compartir archivos por Wi-Fi *** - http://bit.ly/xp-wifi-share\n● Administrar archivos desde un navegador web de PC *** - http://bit.ly/xp-wifi-web\n● Favoritos Carpetas\n● Visores integrados para imágenes, audio y texto\n● Reproductor de vídeo con subtítulos ***\n● Renombrado por lotes\n● Visor hexadecimal\n● Visor de imágenes rápido con zoom y desplazamiento a imágenes anteriores/siguientes\n● Miniaturas para imágenes y vídeos, así como para varios tipos de archivos (según la aplicación asociada)\n● Selección múltiple: siempre disponible, pero sin interrupciones\n● Visualización de archivos APK como ZIP\n● Compartir: envía archivos por Bluetooth, correo electrónico o cualquier otro método compatible con el dispositivo, desde cualquier ubicación\n● Botones y atajos de teclado configurables\n● Funcionamiento fluido con archivos ZIP (como si fueran carpetas normales)\n● Bóveda para cifrar archivos confidenciales: http://bit.ly/xp-vault ***\n\n*** Las funciones marcadas con *** son de pago; requieren donación\n\nX-plore te permite ver el interior de tu dispositivo Android. Y también el exterior.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/00xhawwd4xn6"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore",
+   "mod": true,
+   "shots": [],
+   "pkg": "com.lonelycatgames.Xplore",
+   "vc": 44404,
+   "updated": "2026-12-16",
+   "ts": 1797432821681,
+   "badge": "Nuevo"
+  },
+  {
    "id": "alfredcamera-pro",
    "name": "AlfredCamera Pro",
    "version": "2026.26.0",
