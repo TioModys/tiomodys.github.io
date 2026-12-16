@@ -2414,9 +2414,9 @@
    "shots": [],
    "cover": "https://indiehoy.com/wp-content/uploads/2020/01/youtubepremium-youtubemusic-640x347.png",
    "pkg": "app.morphe.android.apps.youtube.music",
-   "vc": 94953,
+   "vc": 2147483647,
    "updated": "2026-12-16",
-   "ts": 1797428704023,
+   "ts": 1797433796058,
    "badge": "Actualizado"
   },
   {
