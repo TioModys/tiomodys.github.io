@@ -1,6 +1,32 @@
 {
  "apps": [
   {
+   "id": "seal-plus",
+   "name": "Seal Plus",
+   "version": "3.1.0",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://i.postimg.cc/sgcDks9D/Background-Eraser-20261216-224435034.png",
+   "size": "216.07 MB",
+   "rating": 4.7,
+   "desc": "Seal Plus es un potente y moderno descargador de vídeo y audio de código abierto diseñado para dispositivos Android. Permite a los usuarios descargar contenido multimedia de alta calidad de más de 1000 plataformas compatibles gracias al avanzado motor yt-dlp.\n\nLa aplicación ofrece una interfaz limpia con diseño Material Design, combinada con tecnología de descarga de alto rendimiento para garantizar descargas rápidas, estables y fiables.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/sb2krdzu7gxd"
+    }
+   ],
+   "play": "",
+   "mod": true,
+   "shots": [],
+   "cover": "https://i.postimg.cc/hvqk47ck/Disenar-portada-promocional-Seal-fb85c35a.jpg",
+   "pkg": "com.maheshtechnicals.sealplus",
+   "vc": 310,
+   "updated": "2026-12-16",
+   "ts": 1797483050727,
+   "badge": "Nuevo"
+  },
+  {
    "id": "x-plore-file-manager-pro",
    "name": "X-plore File Manager Pro",
    "version": "4.52.02",
