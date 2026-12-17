@@ -2610,26 +2610,26 @@
   {
    "id": "drama-box-pro",
    "name": "Drama Box Pro",
-   "version": "7.0.0",
+   "version": "7.3.0",
    "type": "app",
    "cat": "Entretenimiento",
    "icon": "https://img.utdstc.com/icon/1cb/cda/1cbcda7e556f5173bbaf9a04caec6c1815a1111b7551538739a7acea2a3d40d5:600",
-   "size": "71.22 MB",
+   "size": "64.44M",
    "rating": 4.1,
    "desc": "DramaBox es una aplicación de visualización de vídeos cortos en la que tienes acceso a cientos de historias de dramas diferentes. A diferencia de las plataformas de streaming convencionales, los capítulos de las series de drama de DramaBox duran unos pocos minutos. Gracias a ello, podrás disfrutar del contenido en cualquier momento del día mientras haces una pequeña pausa.\n\nVarios subgéneros dentro del drama\nDramaBox cuenta con contenidos de todo tipo, con historias que te harán reír, llorar o simplemente pasar un rato entretenido. Todos los contenidos de DramaBox son originales, y cuentan también con subtítulos para que puedas visualizarlos incluso cuando no puedes escuchar el audio en tus dispositivos.",
    "downloads": [
     {
      "label": "Descargar APK",
-     "url": "https://1024terabox.com/s/1dmVg-cKqieHMw_2mzL9Zzg"
+     "url": "https://send.now/q1yhxi7m3422"
     }
    ],
    "play": "",
    "mod": true,
    "shots": [],
    "pkg": "com.storymatrix.drama",
-   "vc": 700,
-   "updated": "2026-11-10",
-   "ts": 1794322421526,
+   "vc": 730,
+   "updated": "2026-12-16",
+   "ts": 1797467497654,
    "badge": "Actualizado"
   },
   {
