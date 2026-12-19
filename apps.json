@@ -2551,27 +2551,28 @@
   {
    "id": "duolingo-aprende-idiomas-pro",
    "name": "Duolingo: Aprende Idiomas Pro",
-   "version": "6.107.4",
+   "version": "6.109.5",
    "type": "app",
    "cat": "Educación",
    "icon": "https://m.media-amazon.com/images/I/41cwNN2n2wL.png",
-   "size": "179.15 MB",
+   "size": "217.05 MB",
    "rating": 4.8,
    "desc": "¡Aprende inglés, francés, italiano, portugués, matemáticas, música y más gratis!\n\n¡Aprende un nuevo idioma con la app educativa más descargada del mundo! Duolingo es la app gratuita para aprender más de 40 idiomas mientras te diviertes con lecciones cortas. Practica conversación, comprensión, lectura, escritura y desarrolla tus habilidades de gramática y vocabulario.\n\nDiseñado por expertos en idiomas y querido por cientos de millones de personas en todo el mundo, Duolingo te ayuda a prepararte para conversar en la vida real en español, francés, chino, italiano, alemán, inglés ¡y más!\n\n¡Ahora, también puedes aprender Matemáticas y Música a la manera de Duolingo!\n\n• Desarrolla habilidades matemáticas que usarás en la vida real (desde calcular propinas a identificar patrones) y fortalece tu destreza mental con nuestro curso de matemáticas.\n\n• Aprende a leer y tocar canciones famosas en tu dispositivo con nuestro nuevo curso de música. ¡No necesitas ningún instrumento!",
    "modinfo": "✅ Vidas ilimitadas.\n✅ Todos los trajes desbloqueados.\n✅ Bonificación desbloqueada.\n✅ Disponible para descargar sin conexión",
    "downloads": [
     {
      "label": "DESCARGA APK",
-     "url": "https://send.now/yxc8jslalzyn"
+     "url": "https://send.now/ut6asj0n1a84"
     }
    ],
    "play": "https://play.google.com/store/apps/details?id=com.duolingo",
    "mod": true,
    "shots": [],
+   "cover": "https://storage.ghost.io/c/7a/33/7a33d0f4-927d-4fe8-a6bf-96131b5e76d4/content/images/2026/06/Grid-Hero-Image-2.png",
    "pkg": "com.duolingo",
-   "vc": 2510,
-   "updated": "2026-12-05",
-   "ts": 1796513608557,
+   "vc": 2520,
+   "updated": "2026-12-18",
+   "ts": 1797654775464,
    "badge": "Actualizado"
   },
   {
