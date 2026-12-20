@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "1tap-cleaner-pro",
+   "name": "1Tap Cleaner Pro",
+   "version": "5.22",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://play-lh.googleusercontent.com/RTKE8PfBmgWxT1Q7pdvw1kkyHWegQ6c_sBFTfOByK9Ncl9oVn_WA7pqBzYqjRSLY23AmTIHnaVAMZLVLyrFabQ",
+   "size": "11.10 MB",
+   "rating": 4.7,
+   "desc": "Clear cache, search histories, and defaults\n\nUn solo toque para limpiar todo el caché, registros de búsquedas, historiales y llamadas. Incluye un limpiador para restablecer el lanzamiento de ciertas aplicaciones de manera predeterminada.\n\n¿Se está terminando el espacio para almacenar aplicaciones?\nAhora puedes obtener más espacio de almacenamiento libre limpiando los archivos de datos/caché creados por las aplicaciones.\n\nHay cuatro limpiadores incluidos en ésta aplicación. Limpiador de Caché, Limpiador de Historial y limpiador de Llamadas/Mensajes que te ayudarán a obtener más espacio libre para el almacenamiento interno del teléfono limpiando los archivos del caché, archivos de datos, búsquedas/historial de navegación o registro de llamadas o mensajes. Si has seleccionado lanzar ciertas aplicaciones por default para ciertas acciones, Limpiador de Predeterminadas te ayudará a limpiar las configuraciones predeterminadas.\n\nCaracterísticas:\n★ Un solo toque para limpiar todos los archivos en caché.\n★ Lista todas las aplicaciones lanzadas de manera predeterminada y limpia las predeterminadas seleccionadas.\n★ Avisa al inicio si el caché de una aplicación rebaza los 500 KB.\n★ Lista las aplicaciones por caché, datos, código o tamaño total.\n★ Mostrar página de detalles de la aplicación.\n★ Más intervalos de auto limpieza - Sólo versión PRO",
+   "modinfo": "✅ Anuncios eliminados",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/92oouzq1c2lq"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.a0soft.gphone.acc.free",
+   "mod": true,
+   "shots": [],
+   "cover": "https://cdn.aptoide.com/imgs/e/6/5/e6508f8253447be6b54f0a7509fe0aad_fgraphic.jpg",
+   "pkg": "com.a0soft.gphone.acc.free",
+   "vc": 522,
+   "updated": "2026-12-20",
+   "ts": 1797750374340,
+   "badge": "Nuevo"
+  },
+  {
    "id": "solid-explorer-pro",
    "name": "Solid Explorer Pro",
    "version": "3.7.0b",
