@@ -1,6 +1,33 @@
 {
  "apps": [
   {
+   "id": "sd-maid-se-pro",
+   "name": "SD Maid SE Pro",
+   "version": "2.3.0-rc0",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://f-droid.org/repo/eu.darken.sdmse/en-US/icon_LGvKddFDyozDbsnnU6nNki9bSsyuPUhYgm_vyxqYIEE=.png",
+   "size": "18.14 MB",
+   "rating": 4.8,
+   "desc": "Un asistente de confianza para tu Android, para mantenerlo limpio y ordenado.\n\nSD Maid 2/SE es el asistente de confianza de tu Android para mantenerlo limpio y ordenado.\n\nNadie es perfecto y Android tampoco.\n\n* Las aplicaciones que ya has eliminado dejan algo atrás.\n* Se crean constantemente registros, informes de fallos y otros archivos que no deseas.\n* Tu almacenamiento está acumulando archivos y carpetas que no reconoces.\n* Fotos duplicadas en tu galería.\n\n¡No sigamos aquí… Deja que SD Maid 2/SE te ayude!\n\nSD Maid 2/SE es un administrador de aplicaciones y archivos que se especializa en saber qué aplicaciones han creado archivos específicos en tu dispositivo. SD Maid 2/SE busca en tu dispositivo y compara archivos con las aplicaciones instaladas para ofrecer opciones de liberar espacio de almacenamiento de forma segura.",
+   "modinfo": "✅✅✅✅✅✅✅ \n\nLimpieza de caché y archivos basura de aplicaciones\n\nEliminación de archivos duplicados\n\nCompresión de fotos y videos\n\nDeslizar para limpiar archivos antiguos\n\nLimpieza de un toque mediante widget\n\nProgramación de limpieza\n\nFiltros y reglas personalizadas\n\nTendencias e historial de almacenamiento\n\nMás funciones y controles en toda la aplicación",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/o78zd8kmdocs"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=eu.darken.sdmse",
+   "mod": true,
+   "shots": [],
+   "cover": "https://repository-images.githubusercontent.com/568329126/a8ceb52a-6dd9-4045-9094-8aa2798da634",
+   "pkg": "eu.darken.sdmse",
+   "vc": 2300,
+   "updated": "2026-12-20",
+   "ts": 1797751379720,
+   "badge": "Nuevo"
+  },
+  {
    "id": "1tap-cleaner-pro",
    "name": "1Tap Cleaner Pro",
    "version": "5.22",
