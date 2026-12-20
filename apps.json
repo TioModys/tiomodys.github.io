@@ -1,6 +1,31 @@
 {
  "apps": [
   {
+   "id": "solid-explorer-pro",
+   "name": "Solid Explorer Pro",
+   "version": "3.7.0b",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/8TYqGVCV5BgN623s6nBzxatxLlmRotCINOvZHr4BrVvvdIV9RGWR97tAtwdpDtdm9d7hWgLh1d0A0PbqfLwLEkc",
+   "size": "32.24 MB",
+   "rating": 4.1,
+   "desc": "Potente gestor de archivos de doble panel: local, nube y red.\n\nolid Explorer es un potente gestor de archivos que te da control total sobre los archivos de tu dispositivo, en la nube y en tu red.\n\n🗄️ Diseño de doble panel — arrastra y suelta archivos entre dos paneles\n🔐 Cifrado AES-256 — bloquea archivos con contraseña o huella digital\n🖥️ Acceso a la nube y red — Google Drive, OneDrive, Dropbox, SMB, SFTP, FTP y más\n🌐 Compartir archivos por web — envía archivos a cualquier dispositivo con navegador\n\n\nGestiona los archivos a tu manera\nNavega por dos carpetas en paralelo y arrastra archivos entre paneles: la forma más rápida de organizar tu almacenamiento. Usa la búsqueda indexada para encontrar cualquier cosa al instante, renombra varios archivos con patrones y explora colecciones que clasifican automáticamente tus Descargas, Fotos, Vídeos, Música, Documentos y Aplicaciones.\n\n\nTodo tu almacenamiento en una sola app\nConecta con Google Drive, OneDrive, Dropbox, Box, Mega*, MediaFire, Yandex, Owncloud y SugarSync. Accede a unidades NAS y servidores mediante SMB/CIFS (Samba), SFTP, FTP y WebDAV. Transfiere archivos entre cualquier par de ubicaciones: de nube a nube, de servidor a móvil o de tarjeta SD a NAS, solo arrastra entre paneles.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/a65ty9mar2go"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=pl.solidexplorer2",
+   "mod": true,
+   "shots": [],
+   "pkg": "pl.solidexplorer2",
+   "vc": 307003,
+   "updated": "2026-12-19",
+   "ts": 1797737790112,
+   "badge": "Nuevo"
+  },
+  {
    "id": "proton-mail-pro",
    "name": "Proton Mail Pro",
    "version": "7.12.14",
