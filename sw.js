@@ -22,7 +22,7 @@ self.addEventListener('fetch', e => {
   if (url.origin !== self.location.origin) return;
 
   // Catálogo y página: primero la red (para ver apps nuevas), y si no hay conexión, la copia guardada.
-  const esPagina = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html');
+  const esPagina = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html') || url.pathname.includes('/app/') || url.pathname.endsWith('catalogo.html');
   const esCatalogo = url.pathname.endsWith('apps.json');
   if (esPagina || esCatalogo) {
     const clave = esCatalogo ? url.origin + url.pathname : 'index.html';
