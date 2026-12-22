@@ -10,7 +10,7 @@ import pathlib
 import re
 import datetime
 
-BASE = 'https://tiomody.github.io'   # Cambia esto si usas un dominio propio
+BASE = 'https://tiomodys.github.io'   # Cambia esto si usas un dominio propio
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 def e(x):
     return html.escape('' if x is None else str(x), quote=True)
