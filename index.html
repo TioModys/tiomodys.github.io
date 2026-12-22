@@ -389,6 +389,13 @@ footer{border-top:0;box-shadow:0 -8px 16px -14px rgba(0,0,0,.25);background:var(
 @media (prefers-reduced-motion:reduce){.sq,.card.sq .ico,.card:active .ico{transform:none!important}.btn,.chip,.ico,.card,.card .ico,.sim,.rb,.back,.play,.soc a,.mi,.si,#nav .nv,#nav .nvh,.arw,.cn,.burger,.fx,.sw,.thumb,.dlbox .chip,#abw .abb,.hero .back,.logo,.cs img{transition:none}}
 
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e8edf4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#262b35" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TíoMody">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="mask-icon" href="icon-maskable-512.png" color="#16a05a">
 </head>
 <body>
 <div id="boot" role="status" aria-label="Cargando"><div class="bt">
@@ -1570,6 +1577,37 @@ fetch('apps.json?v='+Date.now()).then(r=>r.json()).then(j=>{APPS=j.apps||[];ADS=
     el.addEventListener('pointerleave',fin);
     el.addEventListener('pointercancel',fin);
   },{passive:true});
+})();
+</script>
+<style>
+#pwa-inst{position:fixed;top:calc(66px + env(safe-area-inset-top,0px));right:14px;z-index:24;display:none;align-items:center;gap:8px;padding:8px 8px 8px 14px;border:0;border-radius:999px;background:var(--bg);color:var(--accent);font:700 13px/1 inherit;font-family:inherit;box-shadow:var(--sh-o);cursor:pointer}
+#pwa-inst.on{display:inline-flex;animation:pwain .35s ease}
+#pwa-inst .px{width:24px;height:24px;border-radius:50%;border:0;background:var(--surface);color:var(--muted);font-size:13px;line-height:1;cursor:pointer;box-shadow:var(--sh-p)}
+@keyframes pwain{from{opacity:0;transform:translateY(-8px) scale(.95)}to{opacity:1;transform:none}}
+</style>
+<button id="pwa-inst" type="button" aria-label="Instalar la app TíoMody">Instalar app <span class="px" data-x aria-label="Cerrar">✕</span></button>
+<script>
+/* ---------- PWA: service worker e instalación ---------- */
+(function(){
+  if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')){
+    addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});
+  }
+  var evt=null,btn=document.getElementById('pwa-inst');
+  var yaInstalada=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  var descartada=localStorage.getItem('pwa_descartada')==='1';
+  addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault();evt=e;
+    if(!yaInstalada&&!descartada)btn.classList.add('on');
+  });
+  btn.addEventListener('click',function(e){
+    if(e.target.hasAttribute('data-x')){
+      btn.classList.remove('on');localStorage.setItem('pwa_descartada','1');return;
+    }
+    if(!evt)return;
+    evt.prompt();
+    evt.userChoice.finally(function(){btn.classList.remove('on');evt=null;});
+  });
+  addEventListener('appinstalled',function(){btn.classList.remove('on');});
 })();
 </script>
 </body>
