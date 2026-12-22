@@ -629,6 +629,7 @@ function detail(a){
     :`<button class="back" id="bk">‹ Volver</button>\n  ${topH}\n  ${statsH}`;
   app.innerHTML=hdr+`
   ${dls}
+  <button class="btn alt share" id="shr" type="button">↗ Compartir esta app</button>
   ${(a.shots&&a.shots.length)?`<div class="car"><div class="cs" id="cs">${a.shots.map(s=>`<img src="${esc(s)}" alt="">`).join('')}</div>${a.shots.length>1?`<button class="cn p" id="cp">‹</button><button class="cn n" id="cx">›</button><div class="dots" id="cd">${a.shots.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>`:''}</div>`:''}
   ${slotsHTML('app-mid')}
   ${a.modinfo?`<div class="cbox modbox" id="mbox"><b class="mt">MOD / Tutorial</b><div class="ct desc">${esc(a.modinfo)}</div></div>`:''}
@@ -637,6 +638,13 @@ function detail(a){
   ${slotsHTML('app-bottom')}
   ${REDES.chat?`<h2>¿Tienes dudas u opiniones?</h2><a class="btn alt" href="${esc(REDES.chat)}" target="_blank" rel="noopener">Únete al chat de Telegram</a>`:''}`;
   $('#bk').onclick=()=>{location.hash=''};
+  const shr=$('#shr');
+  if(shr)shr.onclick=async()=>{
+    const enlace=location.origin+location.pathname+'#'+encodeURIComponent(a.id);
+    if(navigator.share){try{await navigator.share({title:a.name,text:a.name+' en TíoMody',url:enlace})}catch(e){}return}
+    try{await navigator.clipboard.writeText(enlace);toast('Enlace copiado')}
+    catch(e){toast('Copia este enlace: '+enlace)}
+  };
   const hi=app.querySelector('.hero img');
   if(hi)hi.onerror=()=>{const hr=app.querySelector('.hero'),b=hr.querySelector('.back'),hc=app.querySelector('.hcard');hr.replaceWith(b);if(hc)hc.style.marginTop='0'};
   app.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.v});
