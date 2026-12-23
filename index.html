@@ -388,6 +388,11 @@ footer{border-top:0;box-shadow:0 -8px 16px -14px rgba(0,0,0,.25);background:var(
 .card:active .ico{transform:scale(.92,.86)}
 @media (prefers-reduced-motion:reduce){.sq,.card.sq .ico,.card:active .ico{transform:none!important}.btn,.chip,.ico,.card,.card .ico,.sim,.rb,.back,.play,.soc a,.mi,.si,#nav .nv,#nav .nvh,.arw,.cn,.burger,.fx,.sw,.thumb,.dlbox .chip,#abw .abb,.hero .back,.logo,.cs img{transition:none}}
 
+.seg{display:inline-flex;align-items:center;gap:5px;color:var(--accent);font-weight:800}
+.seg svg{flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 4px}
+.tagp{padding:6px 12px;border-radius:999px;background:var(--bg);box-shadow:var(--sh-s);font-size:12px;font-weight:700;color:var(--accent)}
+.tgs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#e8edf4" media="(prefers-color-scheme: light)">
@@ -632,7 +637,8 @@ function simHTML(a){
 function detail(a){
   const dls=(a.downloads||[]).map((d,i)=>`<a class="btn" data-u="${esc(fixUrl(d.url))}" href="${esc(fixUrl(d.url))}" target="_blank" rel="noopener">${esc(d.label||'Descargar')}</a>`).join('');
   const topH=`<div class="top"><div class="ico">${ico(a)}</div><div><h1>${esc(a.name)}</h1><div class="dev">${esc(a.cat)}</div><div class="pill">Versión ${esc(a.version)}</div><div class="meta">${badge(a)}${playBtn(a)}</div></div></div>`;
-  const statsH=`<div class="stats"><div><b>${esc(a.rating)} ★</b><small>Calificación</small></div><div><b>${esc(a.size)}</b><small>Tamaño</small></div><div><b id="vv">${VIS[a.id]==null?'…':fmtV(VIS[a.id])}</b><small>Visitas</small></div></div>`;
+  const SHIELD='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8.6 12 2.4 2.4 4.4-4.4"/></svg>';
+  const statsH=`<div class="stats"><div><b>${esc(a.rating)} ★</b><small>Calificación</small></div><div><b>${esc(a.size)}</b><small>Tamaño</small></div><div><b><span class="seg">${SHIELD}${a.type==='juego'?'Seguro':'Segura'}</span></b><small>Seguridad</small></div></div>${(a.tags&&a.tags.length)?`<div class="tags">${a.tags.map(t=>`<span class="tagp">${esc(t)}</span>`).join('')}</div>`:''}`;
   /* Portada opcional: si la app tiene "cover" se muestra arriba; si no, se ve como siempre */
   const hdr=a.cover?`<div class="hero"><img src="${esc(a.cover)}" alt=""><button class="back" id="bk">‹ Volver</button></div><div class="hcard">${topH}${statsH}</div>`
     :`<button class="back" id="bk">‹ Volver</button>\n  ${topH}\n  ${statsH}`;
@@ -1169,6 +1175,8 @@ function adForm(i){
   <label class="pill">Enlace de Play Store (opcional)</label>
   <input class="in" id="f11" placeholder="https://play.google.com/store/apps/details?id=..." value="${esc(a.play||'')}">
   <label class="pill"><input type="checkbox" id="f12"${a.mod?' checked':''}> Mostrar etiqueta MOD en el icono</label>
+  <label class="pill">Etiquetas (opcional)</label>
+  <div class="tgs">${['Sin anuncios','Premium','Todo desbloqueado'].map(t=>`<label class="pill"><input type="checkbox" class="tgc" value="${t}"${(a.tags||[]).includes(t)?' checked':''}> ${t}</label>`).join('')}</div>
   <label class="pill">Portada (opcional): imagen grande que aparece arriba en la publicación. Pega el enlace o sube una imagen.</label>
   <input class="in" id="f16" placeholder="Enlace de la imagen de portada" value="${esc(a.cover&&!/^img\//.test(a.cover)?a.cover:'')}" autocapitalize="none" autocorrect="off" spellcheck="false">
   <div class="cvp" id="cvp"></div>
@@ -1307,7 +1315,7 @@ function adForm(i){
       if(await subirImg(AD.c,pc,cvNew))cover=pc;
       else{toast('No se pudo subir la portada. Intenta de nuevo.');btn.disabled=false;btn.textContent='Guardar';return}
     }else if(v(16))cover=fixUrl(v(16));
-    const o={id,name,version:v(2),type:$('#f0').value,cat:$('#f3').value,icon:v(4)||'📱',size:v(5),rating:parseFloat(v(8))||5,desc:v(6),modinfo:$('#f13').value.trim()||undefined,downloads,play:fixUrl(v(11)),mod:$('#f12').checked,shots,cover:cover||undefined,pkg:v(14)||undefined,vc:parseInt(v(15))||undefined};
+    const o={id,name,version:v(2),type:$('#f0').value,cat:$('#f3').value,icon:v(4)||'📱',size:v(5),rating:parseFloat(v(8))||5,desc:v(6),modinfo:$('#f13').value.trim()||undefined,downloads,play:fixUrl(v(11)),mod:$('#f12').checked,tags:[...document.querySelectorAll('.tgc:checked')].map(x=>x.value),shots,cover:cover||undefined,pkg:v(14)||undefined,vc:parseInt(v(15))||undefined};
     if(n){o.updated=hoy();o.ts=Date.now();o.badge='Nuevo';AD.apps.unshift(o)}
     else{o.updated=a.updated;o.ts=a.ts;o.badge=a.badge;if(o.version!==a.version||o.vc!==a.vc||$('#f9').checked){o.updated=hoy();o.ts=Date.now();o.badge='Actualizado'}AD.apps[i]=o}
     (await adSave((n?'Agregar ':'Editar ')+name))?adList():adLoad(AD.c);
