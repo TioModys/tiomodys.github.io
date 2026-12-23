@@ -19,6 +19,9 @@
    ],
    "play": "https://play.google.com/store/apps/details?id=eu.darken.sdmse",
    "mod": true,
+   "tags": [
+    "Sin anuncios"
+   ],
    "shots": [],
    "cover": "https://repository-images.githubusercontent.com/568329126/a8ceb52a-6dd9-4045-9094-8aa2798da634",
    "pkg": "eu.darken.sdmse",
