@@ -590,15 +590,16 @@ function verifyView(){
   $('#bk').onclick=()=>{location.hash=a.id};
   $('#rep').onclick=()=>{
     const msg='🚨Ayuda, link de descarga no funciona: '+a.name+' 🤧';
-    const t=encodeURIComponent(msg);
-    /* 1) Intenta abrir la app de Telegram con el mensaje listo; 2) si no se abre, va a la página para descargarla */
+    /* 1) Copia el mensaje; 2) abre directo el grupo en Telegram; 3) si no hay app, abre la página del grupo */
+    if(navigator.clipboard)navigator.clipboard.writeText(msg).then(()=>toast('Mensaje copiado: pégalo en el chat')).catch(()=>toast(msg));
+    else toast(msg);
     let abrio=false;
     const oculto=()=>{if(document.hidden)abrio=true};
     document.addEventListener('visibilitychange',oculto);
-    location.href='tg://msg_url?text='+t;
+    location.href='tg://resolve?domain=Modifyproxchat';
     setTimeout(()=>{
       document.removeEventListener('visibilitychange',oculto);
-      if(!abrio)location.href='https://t.me/share/url?text='+t;
+      if(!abrio)location.href='https://t.me/Modifyproxchat';
     },1500);
   };
   let busy=false;
