@@ -1,6 +1,35 @@
 {
  "apps": [
   {
+   "id": "imagesearchman",
+   "name": "ImageSearchMan",
+   "version": "3.73",
+   "type": "app",
+   "cat": "Productividad",
+   "icon": "https://play-lh.googleusercontent.com/l0SKSbBhJpdZk4z9cTMX1dagxXRPPvaAHplzplQAaicJJap4_fuW_Uh_3ZGAM8uJQmfdCZcT1rUId94hb2W8",
+   "size": "8.57 MB",
+   "rating": 4.3,
+   "desc": "Buscar imágenes, descargar imágenes, compartir imágenes\n\nLa búsqueda de imágenes es más rápida y sencilla que nunca. Ahorre su tiempo con esta aplicación.\n\nLas características de ImageSearchMan incluyen:\n\n・ Buscar imágenes (por palabras clave o archivo de imagen)\n・ Comparte imágenes con otras aplicaciones\n・ Descargar imágenes\n・ Configuración como fondo de pantalla\n・ Buscar imágenes gif de animación\n·Buscar Historia\n・ Visualización a escala de la imagen\n・ Filtros de búsqueda (tipo de contenido, color, tamaño, hora)",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/7dxzmnjxw29f"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=sansunsen3.imagesearcher",
+   "mod": true,
+   "tags": [
+    "Sin anuncios",
+    "Todo desbloqueado"
+   ],
+   "shots": [],
+   "pkg": "sansunsen3.imagesearcher",
+   "vc": 273,
+   "updated": "2026-12-27",
+   "ts": 1798389505779,
+   "badge": "Nuevo"
+  },
+  {
    "id": "sd-maid-se-pro",
    "name": "SD Maid SE Pro",
    "version": "2.3.0-rc0",
