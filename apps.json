@@ -1,6 +1,35 @@
 {
  "apps": [
   {
+   "id": "rs-gestor-de-archivos",
+   "name": "RS Gestor de Archivos",
+   "version": "2.3.3",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/qk5ZNXn_E2bAi_9JSHhMB_pn1b1NloWWCeMr16cJIAsv05Gy5Rm8nlmd5KjnLOIisgiMtNrG5LOjmdlF_ksQk8o",
+   "size": "53.09 MB",
+   "rating": 4,
+   "desc": "Descomprime ZIP, RAR y 7z, gestiona archivos y nube, y envía a la PC o TV.\n\nRS File Manager es un gestor y explorador de archivos (File Explorer) rápido y completo para celulares Android, tabletas y Android TV. Explore el celular, la tarjeta SD, el USB, las nubes y el NAS en un solo lugar, comprima y descomprima archivos ZIP y RAR, y abra PDF, Word, Excel, PowerPoint, fotos, música y video sin instalar nada más. Más de 10 millones de usuarios en todo el mundo confían en la app.\n\nTodo el almacenamiento en un solo lugar\n- Almacenamiento interno, tarjeta SD y unidades USB OTG juntos en la pantalla de inicio\n- Copiar, mover, renombrar, eliminar y buscar entre almacenamientos, con gestión de conflictos en lotes grandes\n- Vistas de cuadrícula y lista, ordenar por nombre, tipo, tamaño o fecha, miniaturas de fotos y video\n\nComprimir y descomprimir: ZIP, RAR, 7z y más\n- Crear archivos ZIP y 7z con contraseña, niveles de compresión y volúmenes divididos\n- Explorar y extraer ZIP, RAR, 7z, TAR, GZ, BZ2 y CAB\n- Abrir un archivo comprimido como una carpeta normal y sacar solo lo que necesita\n- Descomprimir archivos ZIP y 7z divididos en varias partes, e instalar APK y XAPK descargados\n\nNubes y almacenamiento en red\n- Nube: Google Drive (incluidas unidades compartidas), OneDrive, Dropbox, Box, MEGA, pCloud, Nextcloud y Yandex Disk\n- LAN y NAS: SMB 1.0, SMB 2.0 y SMB 3.0 con escaneo de red, SFTP con contraseña o clave privada, FTP y FTPS, WebDAV y WebDAVS\n- Subir, descargar, mover y renombrar archivos remotos como los locales; las conexiones guardadas se reconectan solas\n\nEnviar archivos a la PC o a la TV\n- Ver en la PC: active el servidor FTP integrado para transferencia Wi-Fi y abra el almacenamiento del celular desde cualquier computadora de la misma red\n- Transferencia rápida: envíe archivos a celulares cercanos con RS, o envíe y reciba desde cualquier navegador con un código QR o un enlace, sin cable ni app en el otro lado\n- Conectar a la TV: con RS en el celular y en la TV, en la misma red Wi-Fi, abra fotos, videos, música y documentos en la TV, envíe archivos, instale apps y administre los archivos de la TV desde el celular\n- Envíe video y música a Chromecast, o archivos por Bluetooth\n\nAbrir archivos sin otras apps\n- Visor PDF con búsqueda, miniaturas y marcadores\n- Visor Word, Excel y PowerPoint, con libros de varias hojas y presentaciones\n- Reproductor de video con subtítulos, pistas de audio, velocidad, gestos, reanudación y Chromecast\n- Reproductor de música con listas, ecualizador de 10 bandas y reproducción en segundo plano\n- Visor de imágenes con diapositivas, lector EPUB/MOBI/TXT, visor Markdown y editor de código con resaltado\n\nLiberar espacio\n- Análisis y limpieza de almacenamiento: vea qué carpetas y apps ocupan espacio\n- Encuentre y elimine archivos grandes, duplicados, fotos similares, carpetas vacías y caché\n- Vista de archivos recientes para ver lo que acaba de llegar al dispositivo\n- Widgets de la pantalla de inicio para búsqueda y almacenamiento\n\nProteger los archivos\n- Papelera con limpieza automática, para restaurar archivos eliminados\n- Cifrar archivos con contraseña, ocultar archivos y carpetas de la lista\n- Bloquear la app con PIN o huella",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/bdwms2kzkvyk"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.rs.explorer.filemanager",
+   "mod": true,
+   "tags": [
+    "Sin anuncios",
+    "Todo desbloqueado"
+   ],
+   "shots": [],
+   "pkg": "com.rs.explorer.filemanager",
+   "vc": 247,
+   "updated": "2026-12-27",
+   "ts": 1798394873795,
+   "badge": "Nuevo"
+  },
+  {
    "id": "imagesearchman",
    "name": "ImageSearchMan",
    "version": "3.73",
