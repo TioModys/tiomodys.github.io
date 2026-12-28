@@ -1,6 +1,36 @@
 {
  "apps": [
   {
+   "id": "grok-pro",
+   "name": "Grok Pro",
+   "version": "1.1.03",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Grok-icon.svg/3840px-Grok-icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": "93.45M",
+   "rating": 4.8,
+   "desc": "Responde cualquier pregunta, genera imágenes impactantes. Asistente IA SpaceXSI\n\nGrok es un asistente de IA potente desarrollado por SpaceXSI. Está diseñado para ser lo más veraz, útil y curioso posible, y te ayuda a obtener mejores respuestas, crear más rápido y entender el mundo en tiempo real. Si necesitas conversación inteligente, investigación avanzada, ayuda con código o generación de imágenes y videos de alta calidad, Grok lo hace.\n\nAsistente de IA\nPregunta lo que quieras y recibe respuestas rápidas y bien razonadas. Pídele a Grok que investigue a fondo en la web, resuelva problemas complejos de matemáticas, ciencias y programación, o analice documentos, fotos y enlaces en el chat. Este asistente de IA convierte temas complicados en ideas claras y accionables, y puede manejar tareas de varios pasos con un razonamiento sólido.\n\nGrok Imagine – Generación de imágenes y video con IA\nDisfruta una creación rápida y potente de imágenes y video con IA. Genera imágenes impactantes a partir de texto, crea videos cortos con sonido o convierte tus fotos en videos dinámicos. Incluso puedes generar imágenes solo con la voz. Edita imágenes existentes: quita objetos, cambia fondos o aplica estilos artísticos, con control preciso y alta calidad.\n\nModo de voz de Grok\nTen conversaciones de voz naturales con Grok. Habla con tu asistente de IA y recibe respuestas casi humanas en tiempo real. Personaliza cómo interactúas y elige distintos estilos de conversación según lo que necesites.\n\nInformación en tiempo real de X\nObtén las respuestas más actualizadas. Con acceso directo a X y a la web, este asistente de IA te mantiene al día de las noticias, tendencias y conversaciones de este momento. Pídele a Grok que haga búsquedas avanzadas en X y descubre lo que la gente realmente está diciendo.\n\nTransfiere fácilmente el contexto a Grok\n¿Ya usas ChatGPT, Claude, Gemini u otras herramientas de IA? Transfiere fácilmente tus conversaciones y contexto a Grok y sigue trabajando sin empezar de cero.\n\nCasos de uso reales\nLos estudiantes usan Grok para estudiar y obtener explicaciones claras. Los profesionales lo usan para investigar, escribir, analizar y resolver problemas. Los creadores generan imágenes y videos personalizados en segundos. Los desarrolladores reciben ayuda sólida con código e ideas técnicas. Cualquiera que quiera un asistente de IA rápido, honesto y creativo puede beneficiarse de Grok.\n\n¿Para quién es Grok?\nGrok está hecho para personas curiosas que quieren más que respuestas básicas. Es ideal para estudiantes, profesionales, creadores, investigadores y para quien busca una experiencia potente de chat con IA combinada con herramientas avanzadas de imagen y video. Si valoras la búsqueda de la verdad, la creatividad y el conocimiento en tiempo real, Grok fue hecho para ti.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/hq9bpf8rhyjv"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=ai.x.grok",
+   "mod": true,
+   "tags": [
+    "Sin anuncios",
+    "Premium",
+    "Todo desbloqueado"
+   ],
+   "shots": [],
+   "pkg": "ai.x.grok",
+   "vc": 11102000,
+   "updated": "2026-12-28",
+   "ts": 1798489171637,
+   "badge": "Nuevo"
+  },
+  {
    "id": "rs-gestor-de-archivos",
    "name": "RS Gestor de Archivos",
    "version": "2.3.3",
