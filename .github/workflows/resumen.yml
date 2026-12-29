@@ -2,7 +2,7 @@ name: Resumen semanal
 
 on:
   schedule:
-    - cron: '0 14 * * 1'
+    - cron: '0 14 * * 1'   # lunes 8:00 a. m. en El Salvador (UTC-6)
   workflow_dispatch:
 
 permissions:
@@ -13,6 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Instalar Pillow (para generar la imagen de iconos)
+        run: python3 -m pip install --quiet --break-system-packages pillow
 
       - name: Enviar resumen a Telegram
         env:
