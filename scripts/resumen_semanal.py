@@ -10,6 +10,7 @@ import json
 import os
 import pathlib
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -35,9 +36,13 @@ CABECERAS = {
 
 
 def visitas(app_id):
-    """Devuelve el total de visitas, 0 si no existe, o None si no se pudo leer."""
+    """Devuelve el total de visitas, 0 si no existe, o None si no se pudo leer.
+
+    Abacus limita las consultas seguidas (HTTP 429): se espera y se reintenta.
+    """
     url = f'{CNT}/get/{NS}/{urllib.parse.quote(app_id)}'
-    for intento in range(2):
+    espera = 3
+    for intento in range(5):
         try:
             req = urllib.request.Request(url, headers=CABECERAS)
             with urllib.request.urlopen(req, timeout=15) as r:
@@ -45,9 +50,21 @@ def visitas(app_id):
         except urllib.error.HTTPError as err:
             if err.code == 404:
                 return 0
+            if err.code == 429:
+                try:
+                    espera = max(espera, int(err.headers.get('Retry-After', espera)))
+                except (TypeError, ValueError):
+                    pass
+                time.sleep(min(espera, 60))
+                espera *= 2
+                continue
             print(f'[visitas] {app_id}: HTTP {err.code}', file=sys.stderr)
+            return None
         except Exception as err:
             print(f'[visitas] {app_id}: {type(err).__name__}: {err}', file=sys.stderr)
+            time.sleep(espera)
+            espera *= 2
+    print(f'[visitas] {app_id}: HTTP 429 (sin respuesta tras reintentos)', file=sys.stderr)
     return None
 
 
@@ -105,7 +122,10 @@ def enviar(texto):
 
 def main():
     apps = leer_apps()
-    actuales = {a['id']: visitas(a['id']) for a in apps}
+    actuales = {}
+    for a in apps:
+        actuales[a['id']] = visitas(a['id'])
+        time.sleep(1)   # pausa entre consultas para no pasar el límite de Abacus
     leidas = sum(v is not None for v in actuales.values())
     print(f'Visitas leídas: {leidas} de {len(apps)}', file=sys.stderr)
     foto = leer_foto()
