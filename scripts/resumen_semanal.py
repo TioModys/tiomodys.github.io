@@ -9,6 +9,7 @@ import html
 import json
 import os
 import pathlib
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -26,16 +27,28 @@ def leer_apps():
     return [a for a in datos.get('apps', []) if a.get('id')]
 
 
+CABECERAS = {
+    # Abacus rechaza al identificador por defecto de Python; usamos uno de navegador.
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36',
+    'Accept': 'application/json',
+}
+
+
 def visitas(app_id):
     """Devuelve el total de visitas, 0 si no existe, o None si no se pudo leer."""
     url = f'{CNT}/get/{NS}/{urllib.parse.quote(app_id)}'
-    try:
-        with urllib.request.urlopen(url, timeout=10) as r:
-            return int(json.loads(r.read()).get('value', 0))
-    except urllib.error.HTTPError as err:
-        return 0 if err.code == 404 else None
-    except Exception:
-        return None
+    for intento in range(2):
+        try:
+            req = urllib.request.Request(url, headers=CABECERAS)
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return int(json.loads(r.read()).get('value', 0))
+        except urllib.error.HTTPError as err:
+            if err.code == 404:
+                return 0
+            print(f'[visitas] {app_id}: HTTP {err.code}', file=sys.stderr)
+        except Exception as err:
+            print(f'[visitas] {app_id}: {type(err).__name__}: {err}', file=sys.stderr)
+    return None
 
 
 def leer_foto():
@@ -94,6 +107,7 @@ def main():
     apps = leer_apps()
     actuales = {a['id']: visitas(a['id']) for a in apps}
     leidas = sum(v is not None for v in actuales.values())
+    print(f'Visitas leídas: {leidas} de {len(apps)}', file=sys.stderr)
     foto = leer_foto()
 
     if leidas < len(apps) * 0.5:
