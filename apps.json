@@ -1,6 +1,35 @@
 {
  "apps": [
   {
+   "id": "songsterr-pro",
+   "name": "Songsterr Pro",
+   "version": "7.2.33",
+   "type": "app",
+   "cat": "Herramientas",
+   "icon": "https://play-lh.googleusercontent.com/a_LT8vLMjLA7uG2sRlzf0Oj2TvzAk63HY3YIUZXll-tBYI6T5ffvffSMW7W5jMXWlhlLqRuXMF46ORZK7BRP_A",
+   "size": "17.78 MB",
+   "rating": 4.4,
+   "desc": "Más de 1M tabs y acordes de guitarra, bajo y batería, reproductor interactivo\n\nCon Songsterr puedes aprender más de un millón de tablaturas y acordes de guitarra, bajo y batería de alta calidad con reproducción interactiva y sonido de guitarra realista de alta calidad. Si compra el acceso completo, también obtendrás todos los poderes del reproductor de tablaturas: ralentización, bucle, modo solo, modo de acompañamiento. \n\nTablaturas y acordes \n• Enorme catálogo de tablaturas precisas de Songsterr.com. Acceso instantáneo a más de un millón de tablaturas y acordes.\n• Alta calidad de transcripción. Solo hay una versión de tablatura por canción.\n• Legalidad. Los creadores de música reciben un pago.\n• Múltiples instrumentos. La mayoría de las canciones tienen tablaturas para cada instrumento individual (guitarra, bajo, batería, voz, etc.).\n\nReproductor de tablaturas\n• Motor de guitarra realista. Aprende y toca con Songsterr.\n• Audio oficial. Juega junto con el audio original sincronizado. (Solo Premium)\n• Reproducción a varias velocidades. Reduce la velocidad de la pista para aprender las partes difíciles. (Solo Premium) \n• Silencia la pista actual. Simplemente toca con la pista de acompañamiento. (Solo Premium) \n• Bucle. Toca los compases seleccionados una y otra vez. (Solo Premium) \n• Modo sin conexión. Ve y reproduce tablaturas abiertas previamente sin conexión.\n• Solo. Escucha solo el instrumento que estás aprendiendo. (Solo Premium) \n• Conteo. Te da tiempo para prepararte. (Solo Premium)\n\nNavegación \n• Historial. Accede instantáneamente a las tablaturas que viste recientemente.\n• Favoritos. Accede rápidamente a tus tablaturas favoritas y sincronízalas con el sitio web.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/bcteljxonovb"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=com.songsterr",
+   "mod": true,
+   "tags": [
+    "Sin anuncios",
+    "Todo desbloqueado"
+   ],
+   "shots": [],
+   "pkg": "com.songsterr",
+   "vc": 723300,
+   "updated": "2026-12-31",
+   "ts": 1798701084310,
+   "badge": "Nuevo"
+  },
+  {
    "id": "need-for-speed-most-wanted-2005",
    "name": "Need for Speed: Most Wanted 2005",
    "version": "0.5.11",
