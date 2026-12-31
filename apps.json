@@ -2703,7 +2703,7 @@
   {
    "id": "youtube-music-pro",
    "name": "YouTube Music Pro",
-   "version": "9.51.51",
+   "version": "9.51.52",
    "type": "app",
    "cat": "Música y audio",
    "icon": "https://yt3.googleusercontent.com/ytc/AIdro_l-6FQr2F5viYuELhfXHiUU46MqDNZkXPwUqbdZagQMt9A=s900-c-k-c0x00ffffff-no-rj",
@@ -2713,8 +2713,8 @@
    "modinfo": "⚠️👀 Atención: Debes desinstalar la versión anterior para instalar esta; de lo contrario, la actualización fallará. Y no se instalará la nueva.",
    "downloads": [
     {
-     "label": "Descargar APK",
-     "url": "https://send.now/hho8kh1olrqo"
+     "label": "DESCARGA APK",
+     "url": "https://send.now/zli15xtj329a"
     },
     {
      "label": "Descargar MicroG",
@@ -2724,14 +2724,16 @@
    "play": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music",
    "mod": true,
    "tags": [
+    "Sin anuncios",
+    "Premium",
     "Todo desbloqueado"
    ],
    "shots": [],
    "cover": "https://indiehoy.com/wp-content/uploads/2020/01/youtubepremium-youtubemusic-640x347.png",
    "pkg": "app.morphe.android.apps.youtube.music",
-   "vc": 951510,
-   "updated": "2026-12-29",
-   "ts": 1798525917820,
+   "vc": 951520,
+   "updated": "2026-12-31",
+   "ts": 1798711608647,
    "badge": "Actualizado"
   },
   {
