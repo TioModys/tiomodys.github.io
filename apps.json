@@ -1,6 +1,44 @@
 {
  "apps": [
   {
+   "id": "attack-on-titan",
+   "name": "Attack on Titan",
+   "version": "1.0.5",
+   "type": "juego",
+   "cat": "Acción",
+   "icon": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03662_00/3/i_6ce114992137c476a143c0a1b6ce01359b59f7f6cfab16d661dae71adc39f050/i/icon0.png",
+   "size": "27.44 MB",
+   "rating": 4.5,
+   "desc": "• Rendimiento y gráficos. Corre a 60 FPS en dispositivos compatibles (con opción a 30 FPS para teléfonos menos potentes), resolución 3D ajustable del 40% al 200%, reescalado FSR y soporte de pantalla completa.\n• Controles y cámara. Incluye controles táctiles personalizables sin D-pad virtual, soporte para mandos Bluetooth o USB y un modo opcional en primera persona.\n• Mods y partidas. Permite instalar mods de texturas y modelos 3D, añadir DLC e importar archivos de guardado de PS Vita o Vita3K.\n• Idiomas. El texto del juego está disponible en inglés e indonesio.\n\nRequisitos del sistema\n\n• Sistema operativo. Android 10 o superior con arquitectura de 64 bits (arm64-v8a).\n• Gráficos. GPU compatible con Vulkan.\n• Almacenamiento. Al menos 3 GB libres para la instalación, más espacio adicional temporal mientras se descomprimen los archivos.",
+   "downloads": [
+    {
+     "label": "Descargar APK",
+     "url": "https://send.now/o831nfqxhxbf"
+    },
+    {
+     "label": "DATOS",
+     "url": "https://des.apkgstore.co/AoTWoFV.zip"
+    },
+    {
+     "label": "ARCHIVOS WORKBIN",
+     "url": "https://des.apkgstore.co/workbin%20(Attack%20on%20Titan).rif"
+    }
+   ],
+   "play": "",
+   "mod": false,
+   "tags": [
+    "Sin anuncios",
+    "Todo desbloqueado"
+   ],
+   "shots": [],
+   "cover": "https://m.media-amazon.com/images/S/pv-target-images/b897c98711c6257554739c1ff1a1ee48c380817b2a1a91fc55d894e2b5e09770.jpg",
+   "pkg": "com.aot.vitport",
+   "vc": 93,
+   "updated": "2027-01-01",
+   "ts": 1798828410761,
+   "badge": "Nuevo"
+  },
+  {
    "id": "songsterr-pro",
    "name": "Songsterr Pro",
    "version": "7.2.33",
