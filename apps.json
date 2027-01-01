@@ -361,28 +361,33 @@
   {
    "id": "hollow-knight-silksong",
    "name": "Hollow Knight Silksong",
-   "version": "1.1.0.0",
+   "version": "1.1.33339",
    "type": "juego",
    "cat": "Acción",
    "icon": "https://cdn2.steamgriddb.com/icon/e9fc3b6e6641e69fb8cfbdfac48709ae.png",
-   "size": "1.68 GB",
+   "size": "2.15G",
    "rating": 4.5,
    "desc": "Aventura de acción en la que controlas a Hornet, exploras un reino misterioso, enfrentas enemigos y jefes, consigues habilidades y descubres nuevas zonas.\n\nControles táctiles y compatibilidad con mandos.\nRendimiento nativo ARM64 mediante IL2CPP.\nRenderizado con Vulkan.\nIntegración con Steam y GOG.\nSincronización de partidas guardadas en la nube.\nCompatibilidad con mods BepInEx.\nInterfaz de doble pantalla en dispositivos compatibles. \nRequisitos y funcionamiento importantes:\nNecesitas una copia legítima del juego para obtener sus archivos.\nEl APK no incluye el juego completo.\nRequiere aproximadamente 8 GB libres para el proceso de instalación y compilación.\nEl proyecto descarga herramientas adicionales para preparar el juego.",
+   "modinfo": "🔰 DLC incluido.\n🔰 Corregidos los efectos del agua y la iluminación.\n🔰 Solucionado el problema de la desaparición de la cadena en la Capilla Antigua.\n🔰 Optimizados los shaders.\n🔰 Añadidos dos modos Eco con resolución reducida al 60 % y 50 % para mejorar el rendimiento.",
    "downloads": [
     {
      "label": "Descargar APK",
-     "url": "https://send.now/tyqqdtszh4bs"
+     "url": "https://send.now/b7mwlutkurk9"
     }
    ],
    "play": "",
    "mod": true,
+   "tags": [
+    "Sin anuncios",
+    "Todo desbloqueado"
+   ],
    "shots": [],
    "cover": "https://imgix.bustle.com/uploads/image/2025/9/3/f3eaf6f8/silksong-header-release.jpg?w=1200&h=630&fit=crop&crop=focalpoint&fm=jpg&fp-x=0.4457&fp-y=0.5657",
    "pkg": "com.TeamCherry.HollowKnightSilksong",
-   "vc": 1,
-   "updated": "2026-12-13",
-   "ts": 1797188853142,
-   "badge": "Nuevo"
+   "vc": 6,
+   "updated": "2027-01-01",
+   "ts": 1798827484544,
+   "badge": "Actualizado"
   },
   {
    "id": "good-pizza",
