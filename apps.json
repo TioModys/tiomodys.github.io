@@ -1,6 +1,36 @@
 {
  "apps": [
   {
+   "id": "wps-office-pro",
+   "name": "WPS Office Pro",
+   "version": "26.11.2",
+   "type": "app",
+   "cat": "Educación",
+   "icon": "https://play-lh.googleusercontent.com/43vd6pB9p9f0ggzPb7316RntlfcAfzQt7sQqOq30ipYN7itiD0J_7vIvk10HJnqs7g2Xw1tlw-ECNoxMPqOYnbI",
+   "size": "267.90 MB",
+   "rating": 4.8,
+   "desc": "Compatible con MS Office 365 para PDF, Word,Sheet,Powerpoint, Formulario y Nota.\n\n★ WPS Office: Suite de oficina gratuita para Word, PDF y hojas de cálculo. Es una suite de oficina todo en uno que integra documentos de Word, PDF, hojas de cálculo de Excel, diapositivas de PowerPoint, WPS AI, Formularios, Almacenamiento en la Nube, Edición en línea, Biblioteca de plantillas y Compartir. Accede a varias funciones de WPS Office a través de dispositivos móviles, como escanear archivos PDF, editar diapositivas, convertir hojas de cálculo o ver documentos en cualquier momento y lugar. WPS AI revoluciona tu flujo de trabajo ofreciendo funciones como contenido generado por IA, reescritura, ChatPDFs, OCR alimentado por IA y más.\n\n「Funciones de WPS AI」\n1. Contenido generado por WPS AI (AIGC)\n• ¡Obtén contenido instantáneo y de alta calidad, como resúmenes de reuniones, planificación de eventos, currículums, etc., todo con una solicitud!\n\n2. Reescritura impulsada por IA\n• WPS AI está aquí para ofrecer reescritura y pulido profesional.\n• WPS AI se compromete a ser un asistente de escritura potente y revolucionar el proceso de escritura.\n\n3. ChatPDFs\n• ¡Libre de la tediosa tarea de lectura de PDFs!\n• WPS AI puede procesar fácilmente PDFs largos y proporcionar resúmenes, esquemas o traducciones como prefieras.\n• Mantén conversaciones con WPS AI y obtén respuestas instantáneas sobre los PDFs.\n\n4. OCR impulsado por IA\n• La tecnología OCR revolucionada ayuda a lidiar con el trabajo de entrada de datos.\n• Listo para proporcionar información para cualquier documento escaneado.\n\n★ Como un procesador de palabras profesional, WPS Office es compatible con varios softwares de oficina en funciones principales, más inteligente y más fácil de usar.\n\n「Características típicas de WPS Office」\n\nPotente suite de oficina en tu dispositivo Android\n• Usa plantillas para comenzar a editar tu presupuesto, documentos de Word, presentaciones, hojas de cálculo, currículums y otros archivos.\n• Usa herramientas para convertir y procesar documentos, PDFs e imágenes.\n• Fácil de crear, editar, compartir archivos y colaborar con otros en tiempo real.\n\nEscanea, visualiza, edita, convierte PDFs en tu dispositivo Android\n• Lector PDF gratuito que puede abrir, ver, compartir y comentar PDFs en cualquier lugar y en cualquier dispositivo.\n• Convierte todos los documentos de Office (Word, Texto, Hojas de cálculo, PowerPoint, Documentos, Imágenes) en PDFs.\n• Escanea documentos en papel y conviértelos en PDFs.\n• Admite anotaciones en PDF, firma en PDF, extracción/división de PDFs, fusión de PDFs.\n• Agrega y elimina fácilmente marcas de agua en los PDFs.\n\nPotente función de almacenamiento en la nube, sin miedo a perder documentos\n• Usa WPS Cloud para gestionar todos los documentos, sincronizar en tiempo real en teléfonos móviles y computadoras, y acceder de manera fácil y directa a la edición de documentos de oficina.\n• Guarda documentos en nubes de terceros: Dropbox, Google Drive, Box, Evernote y OneDrive.\n\nSoluciones para trabajar de forma remota en dispositivos Android\n• Almacenamiento en la nube gratuito de 1 GB, soporte para edición en línea y compartir archivos, fácil de construir y unirse al equipo en la nube.\n• Fácil de compartir documentos de oficina a través de WIFI, NFC, DLNA, correo electrónico, mensajería instantánea, WhatsApp, Telegram, Facebook y Twitter.",
+   "downloads": [
+    {
+     "label": "DESCARGA APK",
+     "url": "https://send.now/ungq0ncz3c46"
+    }
+   ],
+   "play": "https://play.google.com/store/apps/details?id=cn.wps.moffice_eng",
+   "mod": true,
+   "tags": [
+    "Sin anuncios",
+    "Todo desbloqueado"
+   ],
+   "shots": [],
+   "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT13E3_6p4Bp78v9KoK-KgjzXSJ8cMzLaUIhn4tsc0vcR21slmWUdXFILzZ&s=10",
+   "pkg": "cn.wps.moffice_eng",
+   "vc": 1653,
+   "updated": "2027-01-02",
+   "ts": 1798908602176,
+   "badge": "Nuevo"
+  },
+  {
    "id": "attack-on-titan",
    "name": "Attack on Titan",
    "version": "1.0.5",
