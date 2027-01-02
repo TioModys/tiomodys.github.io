@@ -399,8 +399,7 @@ footer{border-top:0;box-shadow:0 -8px 16px -14px rgba(0,0,0,.25);background:var(
 .logo-img{height:36px;width:auto;display:block}
 /* ===== Fecha de subida y carrusel de destacadas ===== */
 .top{position:relative}
-.top>div:not(.ico){padding-right:78px}
-.fecha{position:absolute;top:2px;right:0;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.fecha{font-size:12px;font-weight:700;color:var(--muted);margin:4px 0 2px;letter-spacing:.2px}
 .dest{margin:18px 0 6px;background:none;border:0;padding:0}
 .dcar{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .dcar::-webkit-scrollbar{display:none}
@@ -561,7 +560,7 @@ function home(){
     const q=query.toLowerCase(),list=APPS.filter(a=>((a.name||'')+(a.cat||'')+(a.desc||'')).toLowerCase().includes(q));
     app.innerHTML=`<h2>Resultados</h2>${list.length?`<div class="grid">${list.map(cardH).join('')}</div>`:'<p class="pill">No encontramos nada con esa búsqueda.</p>'}`;
   }else{
-    app.innerHTML=APPS.length?destSection()+novSection()+slotsHTML('home-top')+section('Apps más populares',masPop('app'),'apps-top',5)+section('Juegos más populares',masPop('juego'),'juegos-top',5)+slotsHTML('home-mid')+section('Apps',recent('app'),'apps')+section('Juegos',recent('juego'),'juegos'):'<p class="pill">Aún no hay apps publicadas.</p>';
+    app.innerHTML=APPS.length?novSection()+slotsHTML('home-top')+section('Apps más populares',masPop('app'),'apps-top',5)+destSection()+section('Juegos más populares',masPop('juego'),'juegos-top',5)+slotsHTML('home-mid')+section('Apps',recent('app'),'apps')+section('Juegos',recent('juego'),'juegos'):'<p class="pill">Aún no hay apps publicadas.</p>';
   }
   bindCards();
   if(VISLISTO)montarSlots(app);
@@ -665,7 +664,7 @@ function simHTML(a){
 }
 function detail(a){
   const dls=(a.downloads||[]).map((d,i)=>`<a class="btn" data-u="${esc(fixUrl(d.url))}" href="${esc(fixUrl(d.url))}" target="_blank" rel="noopener">${esc(d.label||'Descargar')}</a>`).join('');
-  const topH=`<div class="top"><div class="ico">${ico(a)}</div><span class="fecha">${fmtFecha(a.updated)}</span><div><h1>${esc(a.name)}</h1><div class="dev">${esc(a.cat)}</div><div class="pill">Versión ${esc(a.version)}</div><div class="meta">${badge(a)}${playBtn(a)}${(a.tags||[]).map(t=>`<span class="tagtxt">${esc(t)}</span>`).join('')}</div></div></div>`;
+  const topH=`<div class="top"><div class="ico">${ico(a)}</div><div><h1>${esc(a.name)}</h1><div class="dev">${esc(a.cat)}</div><div class="pill">Versión ${esc(a.version)}</div>${a.updated?`<div class="fecha">ACT. ${fmtFecha(a.updated)}</div>`:''}<div class="meta">${badge(a)}${playBtn(a)}${(a.tags||[]).map(t=>`<span class="tagtxt">${esc(t)}</span>`).join('')}</div></div></div>`;
   const SHIELD='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8.6 12 2.4 2.4 4.4-4.4"/></svg>';
   const statsH=`<div class="stats"><div><b>${esc(a.rating)} ★</b><small>Calificación</small></div><div><b>${esc(a.size)}</b><small>Tamaño</small></div><div><b><span class="seg">${SHIELD}${a.type==='juego'?'Seguro':'Segura'}</span></b><small>Seguridad</small></div></div>`;
   /* Portada opcional: si la app tiene "cover" se muestra arriba; si no, se ve como siempre */
