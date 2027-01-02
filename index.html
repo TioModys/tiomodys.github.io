@@ -395,12 +395,8 @@ footer{border-top:0;box-shadow:0 -8px 16px -14px rgba(0,0,0,.25);background:var(
 .tgs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .tagtxt{font-size:12px;font-weight:700;color:var(--muted)}
 .tagtxt+.tagtxt::before{content:'· ';color:var(--muted)}
-/* ===== Año Nuevo: logo y fuegos artificiales ===== */
-.logo-ano{height:44px;width:auto;display:block;animation:logoFlota 3.2s ease-in-out infinite;transform-origin:center}
-@keyframes logoFlota{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.04)}}
-@media (prefers-reduced-motion:reduce){.logo-ano{animation:none}}
-#fuegos{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9000}
 
+.logo-img{height:36px;width:auto;display:block}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#e8edf4" media="(prefers-color-scheme: light)">
@@ -435,8 +431,7 @@ footer{border-top:0;box-shadow:0 -8px 16px -14px rgba(0,0,0,.25);background:var(
 </g></g>
 </svg>
 <div class="bn"><span class="xt"><svg class="hat2" viewBox="0 0 30 24" aria-hidden="true"><path d="M3 18C3 7 11 1 24 2L28 18Z" fill="#e53935"/><rect x="1" y="15" width="29" height="7" rx="3.5" fill="#fff" stroke="#b0bec5" stroke-width="1"/><circle cx="24" cy="2.5" r="3.6" fill="#fff" stroke="#b0bec5" stroke-width="1"/></svg><span class="xl r" style="--b:#ff3b30;--d:0.00s;--w:-10px">T</span><span class="xl g" style="--b:#ffd60a;--d:0.22s;--w:-9px">í</span><span class="xl r" style="--b:#34c759;--d:0.44s;--w:-7.5px">o</span><span class="xl g" style="--b:#0a84ff;--d:0.66s;--w:-6.5px">M</span><span class="xl r" style="--b:#ff9f0a;--d:0.88s;--w:-7.5px">o</span><span class="xl g" style="--b:#ff2d92;--d:1.10s;--w:-9px">d</span><span class="xl r" style="--b:#64d2ff;--d:1.32s;--w:-10px">y</span></span></div><p id="bm">Cargando…</p></div></div>
-<canvas id="fuegos" aria-hidden="true"></canvas>
-<header><div class="bar"><span class="logo" id="logo"><img class="logo-ano" src="logo-ano-nuevo.png" alt="TíoMody Feliz Año Nuevo"></span><input class="search" id="q" type="search" placeholder="Buscar apps y juegos"><button class="burger" id="bg" aria-label="Menú"><span></span><span></span><span></span></button></div></header>
+<header><div class="bar"><span class="logo" id="logo"><img class="logo-img" src="logo-tiomody.png" alt="TíoMody"></span><input class="search" id="q" type="search" placeholder="Buscar apps y juegos"><button class="burger" id="bg" aria-label="Menú"><span></span><span></span><span></span></button></div></header>
 <main id="app">
 <h1>TíoMody</h1>
 <p>Tienda gratuita de apps y juegos para Android. Encuentra aplicaciones y juegos organizados por categorías, con su descripción, versión, tamaño y enlaces de descarga.</p>
@@ -1648,87 +1643,6 @@ fetch('apps.json?v='+Date.now()).then(r=>r.json()).then(j=>{APPS=j.apps||[];ADS=
   addEventListener('appinstalled',function(){btn.classList.remove('on');});
 })();
 
-/* ---------- Año Nuevo: fuegos artificiales ---------- */
-(function(){
-  const c=document.getElementById('fuegos'); if(!c)return;
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  const g=c.getContext('2d');
-  let W=0,H=0;
-  function ajustar(){
-    const d=Math.min(devicePixelRatio||1,2);
-    W=innerWidth; H=innerHeight;
-    c.width=W*d; c.height=H*d; g.setTransform(d,0,0,d,0,0);
-  }
-  ajustar(); addEventListener('resize',ajustar);
-  const COLORES=['#ff5252','#ffd740','#69f0ae','#40c4ff','#e040fb','#ffab40','#ffffff'];
-  const azar=(a,b)=>a+Math.random()*(b-a);
-  let cohetes=[], chispas=[], activo=false;
-
-  function estallar(px,py,n){
-    n=n||40;
-    const base=COLORES[Math.random()*COLORES.length|0];
-    const otro=COLORES[Math.random()*COLORES.length|0];
-    for(let i=0;i<n;i++){
-      const ang=Math.random()*Math.PI*2, v=azar(1.2,3.6);
-      chispas.push({x:px,y:py,vx:Math.cos(ang)*v,vy:Math.sin(ang)*v,vida:1,baja:azar(.010,.020),
-        r:azar(1.2,2.4),c:Math.random()<.7?base:otro});
-    }
-  }
-  function lanzar(tx,ty){
-    cohetes.push({x:tx,y:H+8,ty:ty});
-    arrancar();
-  }
-  function paso(){
-    g.clearRect(0,0,W,H);
-    cohetes=cohetes.filter(r=>{
-      r.y-=7;
-      g.globalAlpha=1; g.fillStyle='#ffffff';
-      g.beginPath(); g.arc(r.x,r.y,2,0,Math.PI*2); g.fill();
-      if(r.y<=r.ty){estallar(r.x,r.y);return false}
-      return true;
-    });
-    chispas=chispas.filter(p=>{
-      p.vx*=.98; p.vy=p.vy*.98+.04; p.x+=p.vx; p.y+=p.vy; p.vida-=p.baja;
-      if(p.vida<=0)return false;
-      g.globalAlpha=Math.max(p.vida,0); g.fillStyle=p.c;
-      g.beginPath(); g.arc(p.x,p.y,p.r,0,Math.PI*2); g.fill();
-      return true;
-    });
-    g.globalAlpha=1;
-    if(cohetes.length||chispas.length){requestAnimationFrame(paso)}
-    else{activo=false; g.clearRect(0,0,W,H)}
-  }
-  function arrancar(){ if(!activo){activo=true; requestAnimationFrame(paso)} }
-
-  /* Pocos fuegos automáticos, en la parte alta de la pantalla para no tapar el contenido */
-  function automatico(){
-    if(!document.hidden && cohetes.length===0 && chispas.length===0){
-      lanzar(azar(W*.15,W*.85), azar(H*.12,H*.4));
-    }
-    setTimeout(automatico, azar(7000,12000));
-  }
-  setTimeout(automatico, 2500);
-
-  /* Explosiones pequeñas desde el logo, de vez en cuando */
-  function explosionLogo(){
-    const el=document.querySelector('.logo-ano');
-    if(el && !document.hidden){
-      const r=el.getBoundingClientRect();
-      if(r.width){
-        estallar(r.left+r.width/2, r.top+r.height/2, 26);
-        arrancar();
-        if(el.animate) el.animate([{transform:'scale(1)'},{transform:'scale(1.16) rotate(-3deg)'},{transform:'scale(1)'}],{duration:600,easing:'ease-out'});
-      }
-    }
-    setTimeout(explosionLogo, azar(5000,8000));
-  }
-  setTimeout(explosionLogo, 4000);
-
-  /* Al tocar la pantalla, sale un fuego artificial desde abajo hasta el punto tocado */
-  addEventListener('pointerdown',e=>{
-    lanzar(e.clientX, e.clientY);
-  },{passive:true});
-})();
 </script>
 </body>
 </html>
