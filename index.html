@@ -397,6 +397,26 @@ footer{border-top:0;box-shadow:0 -8px 16px -14px rgba(0,0,0,.25);background:var(
 .tagtxt+.tagtxt::before{content:'· ';color:var(--muted)}
 
 .logo-img{height:36px;width:auto;display:block}
+/* ===== Fecha de subida y carrusel de destacadas ===== */
+.top{position:relative}
+.top>div:not(.ico){padding-right:78px}
+.fecha{position:absolute;top:2px;right:0;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.dest{margin:18px 0 6px}
+.dcar{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.dcar::-webkit-scrollbar{display:none}
+.dslide{flex:0 0 88%;scroll-snap-align:center;background:var(--bg);border:0;border-radius:26px;box-shadow:var(--sh-o);padding:10px;text-align:left;cursor:pointer;color:var(--text);font:inherit;overflow:hidden}
+.dimg{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--bg)}
+.dimg img{width:100%;height:100%;object-fit:cover;display:block}
+.dbadge{position:absolute;top:10px;left:10px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#5b21b6;font-size:12px;font-weight:800}
+.dinfo{display:flex;align-items:center;gap:12px;padding:12px 4px 2px}
+.dinfo .ico{width:46px;height:46px;flex:none;border-radius:14px}
+.dtx{flex:1;min-width:0}
+.dtx b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.dtx small{color:var(--muted);font-size:12px}
+.dbtn{flex:none;padding:9px 16px;border-radius:999px;background:var(--bg);box-shadow:var(--sh-s);color:var(--accent);font-weight:800;font-size:13px}
+.ddots{display:flex;justify-content:center;gap:8px;margin-top:8px}
+.ddot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--muted);opacity:.35;cursor:pointer;transition:all .3s ease}
+.ddot.on{opacity:1;background:var(--accent);width:22px;border-radius:6px}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#e8edf4" media="(prefers-color-scheme: light)">
@@ -540,7 +560,7 @@ function home(){
     const q=query.toLowerCase(),list=APPS.filter(a=>((a.name||'')+(a.cat||'')+(a.desc||'')).toLowerCase().includes(q));
     app.innerHTML=`<h2>Resultados</h2>${list.length?`<div class="grid">${list.map(cardH).join('')}</div>`:'<p class="pill">No encontramos nada con esa búsqueda.</p>'}`;
   }else{
-    app.innerHTML=APPS.length?novSection()+slotsHTML('home-top')+section('Apps más populares',masPop('app'),'apps-top',5)+section('Juegos más populares',masPop('juego'),'juegos-top',5)+slotsHTML('home-mid')+section('Apps',recent('app'),'apps')+section('Juegos',recent('juego'),'juegos'):'<p class="pill">Aún no hay apps publicadas.</p>';
+    app.innerHTML=APPS.length?destSection()+novSection()+slotsHTML('home-top')+section('Apps más populares',masPop('app'),'apps-top',5)+section('Juegos más populares',masPop('juego'),'juegos-top',5)+slotsHTML('home-mid')+section('Apps',recent('app'),'apps')+section('Juegos',recent('juego'),'juegos'):'<p class="pill">Aún no hay apps publicadas.</p>';
   }
   bindCards();
   if(VISLISTO)montarSlots(app);
@@ -644,7 +664,7 @@ function simHTML(a){
 }
 function detail(a){
   const dls=(a.downloads||[]).map((d,i)=>`<a class="btn" data-u="${esc(fixUrl(d.url))}" href="${esc(fixUrl(d.url))}" target="_blank" rel="noopener">${esc(d.label||'Descargar')}</a>`).join('');
-  const topH=`<div class="top"><div class="ico">${ico(a)}</div><div><h1>${esc(a.name)}</h1><div class="dev">${esc(a.cat)}</div><div class="pill">Versión ${esc(a.version)}</div><div class="meta">${badge(a)}${playBtn(a)}${(a.tags||[]).map(t=>`<span class="tagtxt">${esc(t)}</span>`).join('')}</div></div></div>`;
+  const topH=`<div class="top"><div class="ico">${ico(a)}</div><span class="fecha">${fmtFecha(a.updated)}</span><div><h1>${esc(a.name)}</h1><div class="dev">${esc(a.cat)}</div><div class="pill">Versión ${esc(a.version)}</div><div class="meta">${badge(a)}${playBtn(a)}${(a.tags||[]).map(t=>`<span class="tagtxt">${esc(t)}</span>`).join('')}</div></div></div>`;
   const SHIELD='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8.6 12 2.4 2.4 4.4-4.4"/></svg>';
   const statsH=`<div class="stats"><div><b>${esc(a.rating)} ★</b><small>Calificación</small></div><div><b>${esc(a.size)}</b><small>Tamaño</small></div><div><b><span class="seg">${SHIELD}${a.type==='juego'?'Seguro':'Segura'}</span></b><small>Seguridad</small></div></div>`;
   /* Portada opcional: si la app tiene "cover" se muestra arriba; si no, se ve como siempre */
@@ -1594,7 +1614,7 @@ fetch('apps.json?v='+Date.now()).then(r=>r.json()).then(j=>{APPS=j.apps||[];ADS=
 /* ---------- Efecto de botón de hule al presionar ---------- */
 (function(){
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  const SEL='.btn,.chip,.ico,.card,.sim,.rb,.back,.play,.soc a,.mi,.si,#nav .nv,#nav .nvh,.arw,.cn,.burger,.fx,.sw,.thumb,.dlbox .chip,#abw .abb,.hero .back,.logo';
+  const SEL='.dslide,.btn,.chip,.ico,.card,.sim,.rb,.back,.play,.soc a,.mi,.si,#nav .nv,#nav .nvh,.arw,.cn,.burger,.fx,.sw,.thumb,.dlbox .chip,#abw .abb,.hero .back,.logo';
   addEventListener('pointerdown',function(e){
     if(e.button>0)return;
     const el=e.target.closest&&e.target.closest(SEL);
@@ -1643,6 +1663,31 @@ fetch('apps.json?v='+Date.now()).then(r=>r.json()).then(j=>{APPS=j.apps||[];ADS=
   addEventListener('appinstalled',function(){btn.classList.remove('on');});
 })();
 
+
+/* ---------- Fecha de subida y carrusel de destacadas ---------- */
+const MESES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+function fmtFecha(f){
+  const m=String(f||'').slice(0,10).split('-');
+  return m.length===3&&+m[1]>=1&&+m[1]<=12 ? (+m[2])+' '+MESES[+m[1]-1]+' '+m[0] : '';
+}
+function destSection(){
+  const l=APPS.filter(a=>a.cover).slice(0,10);
+  if(!l.length)return '';
+  const slides=l.map(a=>`<div class="dslide" onclick="location.hash='${esc(a.id)}'"><div class="dimg"><img src="${esc(a.cover)}" alt="${esc(a.name)}" loading="lazy"><span class="dbadge">Destacado</span></div><div class="dinfo">${ico(a)}<div class="dtx"><b>${esc(a.name)}</b><small>${esc(a.cat||'')}</small></div><span class="dbtn">Ver</span></div></div>`).join('');
+  const puntos=l.map((a,k)=>`<button class="ddot${k?'':' on'}" type="button" aria-label="Destacada ${k+1}" onclick="dIr(${k})"></button>`).join('');
+  return `<div class="dest"><div class="rowh"><h2>Destacadas</h2></div><div class="dcar" id="dcar" onscroll="dSync()">${slides}</div><div class="ddots" id="ddots">${puntos}</div></div>`;
+}
+function dIr(k){
+  const c=document.getElementById('dcar'); if(!c||!c.children[k])return;
+  const s=c.children[k];
+  c.scrollTo({left:s.offsetLeft-(c.clientWidth-s.offsetWidth)/2,behavior:'smooth'});
+}
+function dSync(){
+  const c=document.getElementById('dcar'); if(!c||!c.children[0])return;
+  const w=c.children[0].offsetWidth+14;
+  const i=Math.round(c.scrollLeft/w);
+  document.querySelectorAll('#ddots .ddot').forEach((d,k)=>d.classList.toggle('on',k===i));
+}
 </script>
 </body>
 </html>
